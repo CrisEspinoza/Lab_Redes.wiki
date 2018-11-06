@@ -4,13 +4,13 @@ Las herramientas digitales de Código utilizadas son de codigo abierto, además 
 
 En esta wiki te informara del paso a paso que se va realizando para llegar a la finalizacion del proyecto. Además, de contener información de cada una de las entregas que se realizaran, con una pequeña explicación de los procesos realizados y su respectiva interpretacion de los datos y/o graficos obtenidos en sus resultados finales.
 
-* * A continuación les dejamos cada uno de los sucesos a desarrollar durante el transcurso del proyecto
+* A continuación les dejamos cada uno de los sucesos a desarrollar durante el transcurso del proyecto
 
-* **[Análisis de señales](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-de-se%C3%B1ales)**
-* **[Codificación y modulación digital](https://github.com/CrisEspinoza/Lab_Redes/wiki/Codificaci%C3%B3n-y-modulaci%C3%B3n-digital)**
-* **[ Recepción y demodulación ](https://github.com/CrisEspinoza/Lab_Redes/wiki/Protocolos-de-enlace-y-acceso-al-medio)**
-* **[ Protocolos de enlace y acceso al medio](https://github.com/CrisEspinoza/Lab_Redes/wiki/Protocolos-de-red-y-prototipado-final)**
-* **[Protocolos de red y prototipado final](https://github.com/CrisEspinoza/Lab_Redes/wiki/Recepci%C3%B3n-y-demodulaci%C3%B3n)**
+* * **[Análisis de señales](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-de-se%C3%B1ales)**
+* * **[Codificación y modulación digital](https://github.com/CrisEspinoza/Lab_Redes/wiki/Codificaci%C3%B3n-y-modulaci%C3%B3n-digital)**
+* * **[ Recepción y demodulación ](https://github.com/CrisEspinoza/Lab_Redes/wiki/Protocolos-de-enlace-y-acceso-al-medio)**
+* * **[ Protocolos de enlace y acceso al medio](https://github.com/CrisEspinoza/Lab_Redes/wiki/Protocolos-de-red-y-prototipado-final)**
+* * **[Protocolos de red y prototipado final](https://github.com/CrisEspinoza/Lab_Redes/wiki/Recepci%C3%B3n-y-demodulaci%C3%B3n)**
 
 ## Recursos
 * [Herramientas de desarrollo]()
