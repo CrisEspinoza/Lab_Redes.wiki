@@ -1,4 +1,4 @@
-## ¡Bienvenido al grupo 3 encargado de desarrollar el software con el topico de **"Transmision de audio mediante un par de walkie talkies"** !
+## ¡Bienvenido al repositorio del _Grupo 3_ encargado de desarrollar el software con el topico de **"Transmision de audio mediante un par de walkie talkies"** !
 
 Las herramientas digitales de Código utilizadas son de codigo abierto, además se caracterizan por tener alto potencial de reutilización y alto impacto en el desarrollo. 
 
