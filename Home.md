@@ -9,5 +9,5 @@ Las herramientas digitales de Código utilizadas son de codigo abierto, además 
 * **[Protocolos de red y prototipado final](https://github.com/CrisEspinoza/Lab_Redes/wiki/Recepci%C3%B3n-y-demodulaci%C3%B3n)**
 
 ## Recursos
-* [Herramientas de desarrollo](http://code.iadb.org/about)
-* [Ambiente de trabajo](http://code.iadb.org/about)
+* [Herramientas de desarrollo]()
+* [Ambiente de trabajo]()
