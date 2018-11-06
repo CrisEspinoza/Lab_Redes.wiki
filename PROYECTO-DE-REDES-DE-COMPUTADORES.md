@@ -8,13 +8,13 @@ En esta wiki te informarte del paso a paso que se va realizando para llegar a la
 
 Y por ultimo, cada una sección de entrega tendra sus instrucciones de uso para poder hacer un buen uso del material que se entregara a la finalización de cada una de las etapas.
 
-_**A continuación les dejamos cada uno de los sucesos a desarrollar durante el transcurso del proyecto**_
+* _**A continuación les dejamos cada uno de los sucesos a desarrollar durante el transcurso del proyecto**_
 
-* **[Análisis de señales](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-de-se%C3%B1ales)**``
-* **[Codificación y modulación digital](https://github.com/CrisEspinoza/Lab_Redes/wiki/Codificaci%C3%B3n-y-modulaci%C3%B3n-digital)**
-* **[ Recepción y demodulación ](https://github.com/CrisEspinoza/Lab_Redes/wiki/Protocolos-de-enlace-y-acceso-al-medio)**
-* **[ Protocolos de enlace y acceso al medio](https://github.com/CrisEspinoza/Lab_Redes/wiki/Protocolos-de-red-y-prototipado-final)**
-* **[Protocolos de red y prototipado final](https://github.com/CrisEspinoza/Lab_Redes/wiki/Recepci%C3%B3n-y-demodulaci%C3%B3n)**
+  * **[Análisis de señales](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-de-se%C3%B1ales)**``
+  * **[Codificación y modulación digital](https://github.com/CrisEspinoza/Lab_Redes/wiki/Codificaci%C3%B3n-y-modulaci%C3%B3n-digital)**
+  * **[ Recepción y demodulación ](https://github.com/CrisEspinoza/Lab_Redes/wiki/Protocolos-de-enlace-y-acceso-al-medio)**
+  * **[ Protocolos de enlace y acceso al medio](https://github.com/CrisEspinoza/Lab_Redes/wiki/Protocolos-de-red-y-prototipado-final)**
+  * **[Protocolos de red y prototipado final](https://github.com/CrisEspinoza/Lab_Redes/wiki/Recepci%C3%B3n-y-demodulaci%C3%B3n)**
 
 ## Recursos
 * [Herramientas de desarrollo]()
