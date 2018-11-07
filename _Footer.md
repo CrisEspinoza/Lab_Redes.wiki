@@ -1,1 +1,1 @@
-CC @ 2018  Luis Abello, Cristian Espinoza , Carlos Perez
+Copyright © - 2018  Luis Abello, Cristian Espinoza , Carlos Perez
