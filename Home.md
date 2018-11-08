@@ -17,5 +17,5 @@ Y por ultimo, cada una sección de entrega tendra sus instrucciones de uso para 
   * **[Protocolos de red y prototipado final](https://github.com/CrisEspinoza/Lab_Redes/wiki/Recepci%C3%B3n-y-demodulaci%C3%B3n)**
 
 ## Recursos
-* [Herramientas de desarrollo]()
-* [Ambiente de trabajo]()
+* [Herramientas de desarrollo](https://github.com/CrisEspinoza/Lab_Redes/wiki/Herramientas-de-desarrollo)
+* [Ambiente de trabajo](https://github.com/CrisEspinoza/Lab_Redes/wiki/Ambiente-de-trabajo)
