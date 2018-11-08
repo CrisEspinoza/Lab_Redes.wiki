@@ -2,7 +2,7 @@
 
     * **Herramientas**
 
-      1. Linux: Trabajamos con el sistema operativo Linux, donde estamos utilizando la version de Ubuntu 18.04, donde la pueden encontrar para descargar en el link que se deja acontinuación:
+      1. _Linux:_ Trabajamos con el sistema operativo Linux, donde estamos utilizando la version de Ubuntu 18.04, donde la pueden encontrar para descargar en el link que se deja acontinuación:
          * [[https://www.ubuntu.com/download/desktop]]
 
 
