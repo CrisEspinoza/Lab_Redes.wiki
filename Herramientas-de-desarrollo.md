@@ -13,6 +13,6 @@
         
       3. Pycharm: Es consireado como uno de los mejores IDE para ejecutar codigo en Python, el cual nos permite tener un mejor entendimiento de nuestro codigo y nos ayuda a tener organizado nuestro codigo de una mejor manera.
 
-        * Lo pueden descargar desde la pagina oficial, la cual la pueden encontrar en el siguiente link:
+        1. Lo pueden descargar desde la pagina oficial, la cual la pueden encontrar en el siguiente link:
             [[https://www.jetbrains.com/pycharm/download/#section=linux]]
 
