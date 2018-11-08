@@ -7,9 +7,9 @@
 
       2. Python3:
 
-         * 1. Pip:
-         * 2. Matplotlibr:
-         * 3. Scipy: 
+         1. Pip:
+         2. Matplotlibr:
+         3. Scipy: 
         
       3. Pycharm: Es consireado como uno de los mejores IDE para ejecutar codigo en Python, el cual nos permite tener un mejor entendimiento de nuestro codigo y nos ayuda a tener organizado nuestro codigo de una mejor manera.
 
