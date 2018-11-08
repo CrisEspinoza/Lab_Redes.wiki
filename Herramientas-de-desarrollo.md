@@ -23,7 +23,7 @@
 
             2. Numpy: Es una extensión de Python, que le agrega mayor soporte para vectores y matrices, constituyendo una biblioteca de funciones matemáticas de alto nivel para operar con esos vectores o matrices.
 
-               * Podemos encontrar esta libreria en el siguiente link, donde la podemos descargar siguiendo una serie de pasos:
+               * La cual la podemos instalar mediante la libreria mencionada anteriormente **Pip** de la siguiente maner como nos indica el siguiente link.
 
                   * [[https://www.scipy.org/install.html]]
 
