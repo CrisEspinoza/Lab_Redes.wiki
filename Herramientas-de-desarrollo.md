@@ -18,6 +18,7 @@
             1. Pip: Es un sistema de gestión de paquetes utilizado para instalar y administrar paquetes de software escritos en Python. La gran ventaja que nos entrega esta libreria es que permite instalar una cantidad enorme de variacion para Python3 de una manera muy facil y intuitiva. 
                
                * Podemos encontrar esta libreria en el siguiente link, donde la podemos descargar siguiendo una serie de pasos:
+
                   * [[https://pypi.org/project/pip/]]
 
             2. Numpy: Es una extensión de Python, que le agrega mayor soporte para vectores y matrices, constituyendo una biblioteca de funciones matemáticas de alto nivel para operar con esos vectores o matrices.
