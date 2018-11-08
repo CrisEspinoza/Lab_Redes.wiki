@@ -1,8 +1,14 @@
 ## ¡Bienvenido a la primera entrega correspondiente a **Análisis de señales** !
 
- * En esta entrega debemos realizar la lectura del archivo, donde al graficar dicho resultado no da lo siguiente:
-  
-    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20ook%20original.png]]
+ * En esta primera aprte del laboratorio nos dedicamos a la lectura del audio con el fin de poder realizat la representacion grafica de él. Luego procedimos a aplicar la transformada de fourier al audio con el fin de poder obtener el grafico obtiendo los resultados esperados. Por ultimo, tomamos dicho resultado para poder generar el espectograma del audio.
+ * En un siguiente paso, realizamos un filtro paso bajo, para luego de eso realizar el nuevo grafico que representa al espectrograma, con el de aplicar la transformada de fourier inversa para volver al audio original sin perder información.
+
+* Las pruebas que realizamos para comprobar y analizar nuestros resultados fueron aplicadas a distintos audios los cuales se pueden observar en los siguientes link:
+
+  * 
+  * 
+
+
 
 
 ## Requisitos
