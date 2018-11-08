@@ -2,10 +2,10 @@
 
    * Herramientas
 
-      1.Linux:
+      1. Linux:
 
 
-      2.Python3:
+      2. Python3:
 
          * 2.1 Pip:
          * 2.2 Matplotlibr:
