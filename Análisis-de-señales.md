@@ -12,4 +12,4 @@
 * Luego de analizar cada una de las pruebas y interpretar dedujimos que ......
 
 ## Requisitos
-* [Instrucciones de uso](http://code.iadb.org/about)
+* [Instrucciones de uso](https://github.com/CrisEspinoza/Lab_Redes/wiki/Intrucciones-de-uso)
