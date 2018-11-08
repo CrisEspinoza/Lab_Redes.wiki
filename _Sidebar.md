@@ -1,6 +1,7 @@
 * Entregables
 
-  * **[Análisis de señales](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-de-se%C3%B1ales)**``
+  * **[Análisis de señales](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-de-se%C3%B1ales)**
+    * **[Prueba 1](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-1)**
   * **[Codificación y modulación digital](https://github.com/CrisEspinoza/Lab_Redes/wiki/Codificaci%C3%B3n-y-modulaci%C3%B3n-digital)**
   * **[ Recepción y demodulación ](https://github.com/CrisEspinoza/Lab_Redes/wiki/Protocolos-de-enlace-y-acceso-al-medio)**
   * **[ Protocolos de enlace y acceso al medio](https://github.com/CrisEspinoza/Lab_Redes/wiki/Protocolos-de-red-y-prototipado-final)**
