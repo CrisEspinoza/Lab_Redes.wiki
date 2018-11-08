@@ -1,6 +1,6 @@
 * En esta seccion tendremos la descripción de cada una de las herramientas que estamos utilizando para el desarrollo del programa, donde daremos las formas de descargas y una pequeña descripción enfocando en su utilidad que nos brinda.
 
-   * Herramientas
+    **Herramientas**
 
       1. Linux: Trabajamos con el sistema operativo Linux, donde estamos utilizando la version de Ubuntu 18.04, donde la pueden encontrar para descargar en el link que se deja acontinuación:
          * [[https://www.ubuntu.com/download/desktop]]
