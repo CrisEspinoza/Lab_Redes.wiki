@@ -3,6 +3,7 @@
     * **Herramientas**
 
       1. _Linux:_ Trabajamos con el sistema operativo Linux, donde estamos utilizando la version de Ubuntu 18.04, donde la pueden encontrar para descargar en el link que se deja acontinuación:
+         
          * [[https://www.ubuntu.com/download/desktop]]
 
 
@@ -13,10 +14,14 @@
          * Ademas, estamos utilizando las siguientes librerias del lenguaje antes mencionado:
 
             1. Pip: Es un sistema de gestión de paquetes utilizado para instalar y administrar paquetes de software escritos en Python. La gran ventaja que nos entrega esta libreria es que permite instalar una cantidad enorme de variacion para Python3 de una manera muy facil y intuitiva. 
-               * Podemos encontrar esta libreria en el siguiente link, donde la podemos descargar siguiendo una serie de pasos:
+               
+* Podemos encontrar esta libreria en el siguiente link, donde la podemos descargar siguiendo una serie de pasos:
                   * [[https://pypi.org/project/pip/]]
 
-            2. Numpy: 
+            2. Numpy: Es una extensión de Python, que le agrega mayor soporte para vectores y matrices, constituyendo una biblioteca de funciones matemáticas de alto nivel para operar con esos vectores o matrices.
+
+               * Podemos encontrar esta libreria en el siguiente link, donde la podemos descargar siguiendo una serie de pasos:
+                  * [[https://www.scipy.org/install.html]]
 
             3. Matplotlibr: Es una biblioteca para la generación de gráficos a partir de datos contenidos en listas o arrays en el lenguaje de programación Python y su extensión matemática NumPy.
     
