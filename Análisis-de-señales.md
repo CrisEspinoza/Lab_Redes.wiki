@@ -13,6 +13,7 @@
   * [Prueba 6](http://code.iadb.org/about)
   * [Prueba 7](http://code.iadb.org/about)
 
+* Luego de analizar cada una de las pruebas y interpretar dedudimos que ......
 
 ## Requisitos
 * [Instrucciones de uso](http://code.iadb.org/about)
