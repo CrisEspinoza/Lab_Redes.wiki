@@ -66,6 +66,9 @@
 
 * Por último el programa tiene la opción número 4, la cual podemos presionar en cualquier momento para poder finalizar el programa, ya se para poder terminar el programa o para poder empezar el análisis con otro archivo, donde se puede apreciar de mejor manera en la imagen que se deja a continuación.
 
-    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/InstruccionesDeUso/imagen8.png]]
+    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/InstruccionesDeUso/imagen7.png]]
+
+* Así es una de las formas correcta de ocupar nuestro programa, donde se puede realizar cada una de las funcionalidades solicitadas para la entrega número 1.
+
 
  
