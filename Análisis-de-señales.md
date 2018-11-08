@@ -5,10 +5,13 @@
 
 * Las pruebas que realizamos para comprobar y analizar nuestros resultados fueron aplicadas a distintos audios los cuales se pueden observar en los siguientes link:
 
-  * 
-  * 
-
-
+  * Prueba 1: (http://code.iadb.org/about)
+  * Prueba 2: (http://code.iadb.org/about)
+  * Prueba 3: (http://code.iadb.org/about)
+  * Prueba 4: (http://code.iadb.org/about)
+  * Prueba 5: (http://code.iadb.org/about)
+  * Prueba 6: (http://code.iadb.org/about)
+  * Prueba 7: (http://code.iadb.org/about)
 
 
 ## Requisitos
