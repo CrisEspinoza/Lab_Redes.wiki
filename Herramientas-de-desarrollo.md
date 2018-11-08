@@ -6,7 +6,10 @@
          * [[https://www.ubuntu.com/download/desktop]]
 
 
-      2. _Python3:_
+      2. _Python3:_ Es un lenguaje de programación interpretado el cual se caracteriza por ser un lenguaje de programación multiparadigma, ya que soporta orientación a objetos, programación imperativa y, en menor medida, programación funcional. En esta versión del trabajo se esta utilizando Python 3.6 .
+Tener en consideracion que lo podemos descargar desde el siguiente link que se deja acontinuacion: 
+         * [[https://www.python.org/downloads/]]
+
 
          1. Pip:
          2. Matplotlibr:
