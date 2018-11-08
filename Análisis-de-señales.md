@@ -5,13 +5,13 @@
 
 * Las pruebas que realizamos para comprobar y analizar nuestros resultados fueron aplicadas a distintos audios los cuales se pueden observar en los siguientes link:
 
-  * [Prueba 1](http://code.iadb.org/about)
-  * [Prueba 2](http://code.iadb.org/about)
-  * [Prueba 3](http://code.iadb.org/about)
-  * [Prueba 4](http://code.iadb.org/about)
-  * [Prueba 5](http://code.iadb.org/about)
-  * [Prueba 6](http://code.iadb.org/about)
-  * [Prueba 7](http://code.iadb.org/about)
+  * [Prueba 1](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-1)
+  * [Prueba 2](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-2)
+  * [Prueba 3](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-3)
+  * [Prueba 4](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-4)
+  * [Prueba 5](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-5)
+  * [Prueba 6](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-6)
+  * [Prueba 7](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-7)
 
 * Luego de analizar cada una de las pruebas y interpretar dedudimos que ......
 
