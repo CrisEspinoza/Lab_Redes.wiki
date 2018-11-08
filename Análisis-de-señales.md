@@ -6,9 +6,7 @@
 * Las pruebas que realizamos para comprobar y analizar nuestros resultados fueron aplicadas a distintos audios los cuales se pueden observar en los siguientes link:
 
   * [Prueba 1](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-1)
-  * [Prueba 2](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-2)
-  * [Prueba 3](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-3)
-
+  
 * Luego de analizar cada una de las pruebas y interpretar dedujimos que ......
 
 ## Requisitos
