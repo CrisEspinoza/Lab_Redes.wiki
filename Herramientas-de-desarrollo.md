@@ -12,11 +12,23 @@
              * [[https://www.python.org/downloads/]]
          * Ademas, estamos utilizando las siguientes librerias del lenguaje antes mencionado:
 
-            1. Pip:
-            2. Matplotlibr:
-            3. Scipy: 
+            1. Pip: Es un sistema de gestión de paquetes utilizado para instalar y administrar paquetes de software escritos en Python. La gran ventaja que nos entrega esta libreria es que permite instalar una cantidad enorme de variacion para Python3 de una manera muy facil y intuitiva. 
+               * Podemos encontrar esta libreria en el siguiente link, donde la podemos descargar siguiendo una serie de pasos:
+                  * [[https://pypi.org/project/pip/]]
+
+            2. Numpy: 
+
+            3. Matplotlibr: Es una biblioteca para la generación de gráficos a partir de datos contenidos en listas o arrays en el lenguaje de programación Python y su extensión matemática NumPy.
+    
+               * La cual la podemos instalar mediante la libreria mencionada anteriormente **Pip** de la siguiente maner como nos indica el siguiente link.
+                  * [[https://matplotlib.org/faq/installing_faq.html]]
+
+            4. Scipy: Es una biblioteca open source de herramientas y algoritmos matemáticos para Python que nació a partir de la colección original de Travis Oliphant que consistía de módulos de extensión para Python.
+
+               * La cual la podemos instalar mediante la libreria mencionada anteriormente **Pip** de la siguiente maner como nos indica el siguiente link.
+                  * [[https://www.scipy.org/install.html]]
         
-      **3. _Pycharm:_ ** Es consireado como uno de los mejores IDE para ejecutar codigo en Python, el cual nos permite tener un mejor entendimiento de nuestro codigo y nos ayuda a tener organizado nuestro codigo de una mejor manera.
+      3. _Pycharm:_ Es consireado como uno de los mejores IDE para ejecutar codigo en Python, el cual nos permite tener un mejor entendimiento de nuestro codigo y nos ayuda a tener organizado nuestro codigo de una mejor manera.
          1. Lo pueden descargar desde la pagina oficial, la cual la pueden encontrar en el siguiente link:
             * [[https://www.jetbrains.com/pycharm/download/#section=linux]]
 
