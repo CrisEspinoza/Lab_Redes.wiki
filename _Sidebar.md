@@ -14,5 +14,5 @@
 
 
 * Recursos
-  * [Herramientas de desarrollo]()
-  * [Ambiente de trabajo]()
+  * [Herramientas de desarrollo](https://github.com/CrisEspinoza/Lab_Redes/wiki/Herramientas-de-desarrollo)
+  * [Ambiente de trabajo](https://github.com/CrisEspinoza/Lab_Redes/wiki/Ambiente-de-trabajo)
