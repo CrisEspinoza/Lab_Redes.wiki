@@ -10,6 +10,7 @@
       2. _Python3:_ Es un lenguaje de programación interpretado el cual se caracteriza por ser un lenguaje de programación multiparadigma, ya que soporta orientación a objetos, programación imperativa y, en menor medida, programación funcional. En esta versión del trabajo se esta utilizando Python 3.6 .
 
          * Tener en consideracion que lo podemos descargar desde el siguiente link que se deja acontinuacion: 
+
              * [[https://www.python.org/downloads/]]
 
          * Ademas, estamos utilizando las siguientes librerias del lenguaje antes mencionado:
@@ -22,6 +23,7 @@
             2. Numpy: Es una extensión de Python, que le agrega mayor soporte para vectores y matrices, constituyendo una biblioteca de funciones matemáticas de alto nivel para operar con esos vectores o matrices.
 
                * Podemos encontrar esta libreria en el siguiente link, donde la podemos descargar siguiendo una serie de pasos:
+
                   * [[https://www.scipy.org/install.html]]
 
             3. Matplotlibr: Es una biblioteca para la generación de gráficos a partir de datos contenidos en listas o arrays en el lenguaje de programación Python y su extensión matemática NumPy.
