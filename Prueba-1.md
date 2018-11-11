@@ -1,7 +1,6 @@
 * Nombre de audio: Creado por el equipo de trabajo - Sonidos de pajaros
 
 * Parametros de entrada fueron colocados los siguientes:
-   Nombre de audio: audio4.wav
    Frecuencia de filtro paso bajo: 4000
    Orden del polinomio de ajuste: 10
 
