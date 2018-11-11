@@ -7,6 +7,7 @@
 
   * [Prueba 1](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-1)
   * [Prueba 2](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-2)
+  * [Prueba 3](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-3)
 
 ## Requisitos
 * [Instrucciones de uso](https://github.com/CrisEspinoza/Lab_Redes/wiki/Intrucciones-de-uso)
