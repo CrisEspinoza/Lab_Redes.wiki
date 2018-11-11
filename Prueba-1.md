@@ -1,8 +1,8 @@
 * Nombre de audio: Creado por el equipo de trabajo - Sonidos de pajaros
 
 * Parametros de entrada fueron colocados los siguientes:
-   Frecuencia de filtro paso bajo: 4000
-   Orden del polinomio de ajuste: 10
+   * Frecuencia de filtro paso bajo: 4000
+   * Orden del polinomio de ajuste: 10
 
 * Dado los parámetros anteriores se obtienen los siguientes gráficos
    * Gráfico Amplitud[dB] v/s Tiempo [s]
