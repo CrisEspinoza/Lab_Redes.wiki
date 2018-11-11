@@ -1,18 +1,18 @@
-* Nombre de audio: ask-snr=5 
+* Nombre de audio: ook
 
 * Primero procedimos a leer el archivo lo cual nos entregó el siguiente gráfico: 
   * Donde podemos observar que las frecuencias de este audio se encuentra dentro del rango de lo auditivo para nuestro cuerpo que recaen entre [-20000 , 20000] de frecuencia.
 
 * Luego, le aplicamos la transformada de fourier donde  
 
-  1. Frecuencia de filtro paso bajo: 3000
-     Orden del polinomio de ajuste: 9
+  1. Frecuencia de filtro paso bajo: 2500
+     Orden del polinomio de ajuste: 6
 
-  2. Frecuencia de filtro paso bajo: 7000
-     Orden del polinomio de ajuste: 17
-
-  3. Frecuencia de filtro paso bajo: 15000
+  2. Frecuencia de filtro paso bajo: 5000
      Orden del polinomio de ajuste: 10
+
+  3. Frecuencia de filtro paso bajo: 10000
+     Orden del polinomio de ajuste: 15
 
 * Definiendo los parametros anteriores obtenemos los siguientes graficos: 
 
