@@ -48,16 +48,15 @@
 
       * Prueba 1 ( Frecuencia de filtro paso bajo: 5000 -  Orden del polinomio de ajuste: 9 )
 
-             [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20fsk-snr%3D10%20aplicando%20T.Fourier%20(Paso%20Bajo)_5000.0_8.0.png]]
+         [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20fsk-snr%3D10%20aplicando%20T.Fourier%20(Paso%20Bajo)_5000.0_8.0.png]]
 
       * Prueba 2 ( Frecuencia de filtro paso bajo: 7500 - Orden del polinomio de ajuste: 12 ) 
 
-             [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20fsk-snr%3D10%20aplicando%20T.Fourier%20(Paso%20Bajo)_7500.0_12.0.png]]
+         [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20fsk-snr%3D10%20aplicando%20T.Fourier%20(Paso%20Bajo)_7500.0_12.0.png]]
 
       * Prueba 3 ( Frecuencia de filtro paso bajo: 10000 - Orden del polinomio de ajuste: 14 )
 
-             [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20fsk-snr%3D10%20aplicando%20T.Fourier%20(Paso%20Bajo)_10000.0_14.0.png]]
-
+         [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20fsk-snr%3D10%20aplicando%20T.Fourier%20(Paso%20Bajo)_10000.0_14.0.png]]
 
         * A través de los gráficos anteriores es posible evidenciar lo que sucede cuando aumentamos la frecuencia de corte, en primera instancia para una frecuencia de corte de 5000 Hz sólo es posible visualizar un pico de amplitud ya que el segundo pico de amplitud está sobre la frecuencia de corte, para el segundo gráfico aumentamos el valor de la frecuencia de corte a 7500 Hz lo que está cercano a los valores del segundo pico de amplitud, por lo que es posible visualizar una pequeña parte de ese fragmento de la amplitud total. Finalmente en el tercer gráfico se puede visualizar completamente el segundo pico de amplitud ya que la frecuencia de corte contiene al valor de la frecuencia a la que pertenece el pico de amplitud.
 
