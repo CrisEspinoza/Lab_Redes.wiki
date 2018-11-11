@@ -11,7 +11,7 @@
       * Este gráfico muestra el audio original en términos del tiempo y su amplitud, mostrando cómo la señal va cambiando en el tiempo.
 
    * Gráfico Amplitud[dB] v/s Frecuencia[Hz] 
-      [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20audio%20aplicando%20T.Fourier.png]]
+      [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20audio%20aplicando%20T.Fourier_4000.0_10.0.png]]
       * Para la realización de este gráfico fue necesario realizar la transformada de Fourier la cual realiza un cambio de dominio del tiempo al de las frecuencias del sonido original, además por el tipo de gráfico, se puede determinar que la energía de las señales están concentradas en las bajas frecuencias.
 
    * Espectrograma Frecuencia [Hz] v/s Tiempo [s] v/s Amplitud
