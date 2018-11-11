@@ -18,26 +18,25 @@
 
   * Gráfico Amplitud[dB] v/s Tiempo [s] 
 
-    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20ask-snr%3D5%20original.png]]
+    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20ook%20original.png]]
 
       * Este gráfico al analizar corresponde al gráfico que describe las características del audio, por un lado en el eje y la amplitud de la señal, y por el otro lado los tiempos de reproducción del audio para cada amplitud. Independiente de la combinación de parámetros  es el mismo gráfico para los tres conjuntos de parámetros de entrada.
 
   * Gráfico Amplitud[dB] v/s Frecuencia[Hz] 
-
-    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20ask-snr%3D5%20aplicando%20T.Fourier.png]]
+   [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20ook%20aplicando%20T.Fourier.png]]
 
       * Cómo es posible apreciar en el gráfico, existe una mayor concentración de la señal en las frecuencias bajas, y a medida que esta aumenta la señal se hace más tenue hasta que prácticamente desaparece
 
   * Espectrograma Frecuencia [Hz] v/s Tiempo [s]
   
-    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/ask-snr%3D5-spectrogram.png]]
+    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/ook-spectrogram.png]]
 
       * A partir de este gráfico es posible verificar lo dicho anteriormente, los colores amarillos indican una mayor amplitud y frecuencias más significativas en la señal, las cuales se concentran en las bajas frecuencias, se puede apreciar además que existe una caída en la amplitud de las frecuencias entre los 10000 y 12500 Hz aproximadamente, y luego existe un ligero aumento de la amplitud hasta alrededor de los 16000 Hz, el cual es posible visualizar en la gráfica de frecuencias anterior.
 
 
   * Gráfico Amplitud [dB] v/s Tiempo (Utilizando Transformada inversa)
   
-    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20ask-snr%3D5%20aplicando%20TF.%20Inversa.png]]
+    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20ook%20aplicando%20TF.%20Inversa.png]]
 
       * Como se ha mencionado anteriormente para un audio distinto, se verifica que la transformada de fourier está bien, pues tanto este gráfico como el de la transformada coinciden a la perfección y se verifica nuevamente la reversibilidad de esta operación
 
