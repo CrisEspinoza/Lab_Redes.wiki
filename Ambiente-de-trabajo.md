@@ -8,7 +8,8 @@
          [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/InstruccionesDeUso/Ambiente%20de%20desarrollo/imagen1.png]]
 
     * Paso 2: Actualizamos y instalamos los programas que trae por defecto el sistema operativo Linux, de la siguiente forma: 
-       [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/InstruccionesDeUso/Ambiente%20de%20desarrollo/imagen2.png]]
+       
+ [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/InstruccionesDeUso/Ambiente%20de%20desarrollo/imagen2.png]]
 
     * Paso 3: Para comprobar que se instalo correctamente Python, revisamos la version con la cual tendremos en nuestro sistema operativo, instruducciendo el siguiente comando en la consola: 
        [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/InstruccionesDeUso/Ambiente%20de%20desarrollo/imagen3.png]]
