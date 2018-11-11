@@ -4,7 +4,7 @@
 
     * Paso 1: Asumiendo que estamos operando en un sistema operativo Linux
  
-      *  Actualizamos nuestro sistema, de la siguiente manera como se aprecia en la imagen de acontianuación 
+      * Actualizamos nuestro sistema, de la siguiente manera como se aprecia en la imagen de acontianuación 
 
 [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/InstruccionesDeUso/Ambiente%20de%20desarrollo/imagen1.png]]
 
