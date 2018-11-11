@@ -26,3 +26,9 @@
 
       [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/InstruccionesDeUso/Ambiente%20de%20desarrollo/imagen 5.png]]
 
+  * Luego de terminar todo los pasos anteriores una de las recomendaciones para tener un mejor manejo del codigo que se realizo, se recomienda descargar Pycharm, el cual cumple de la funcion de poder ver el codigo realizado en python de una manera mas amigable para el usuario.
+    
+    * Esto se puede obtener entrando al sofware de Ubuntu y buscarlo y descargar en su ultima instancia como se puede apreciar en la siguiente imagen
+       [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/InstruccionesDeUso/Ambiente%20de%20desarrollo/imagen8.png]]
+
+### [Referencia](https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-local-programming-environment-on-ubuntu-16-04)
