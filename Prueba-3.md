@@ -65,13 +65,16 @@
     * Tener en cuenta que en esta sección tendremos 3 gráficos distintos correspondientes a cada uno de los casos que se describieron al iniciar la prueba
 
       * Prueba 1 ( Frecuencia de filtro paso bajo: 5000 -  Orden del polinomio de ajuste: 9 )
-             [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20ook%20aplicando%20T.Fourier%20(Paso%20Bajo)_2500.0_6.0.png]]
+
+         [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/fsk-snr%3D10-spectrogramFiltrado_5000.0_8.0.png]]
 
       * Prueba 2 ( Frecuencia de filtro paso bajo: 7500 - Orden del polinomio de ajuste: 12 ) 
-             [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20ook%20aplicando%20T.Fourier%20(Paso%20Bajo)_5000.0_10.0.png]]
+
+         [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/fsk-snr%3D10-spectrogramFiltrado_7500.0_12.0.png]]
 
       * Prueba 3 ( Frecuencia de filtro paso bajo: 10000 - Orden del polinomio de ajuste: 14 )
-             [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20ook%20aplicando%20T.Fourier%20(Paso%20Bajo)_10000.0_15.0.png]]
+
+         [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/fsk-snr%3D10-spectrogramFiltrado_10000.0_14.0.png]]
 
         * Para terminar con el análisis de pruebas, tomamos los espectrogramas aplicados a los datos con el filtro, donde a medida que aumenta la frecuencia de corte es posible visualizar de mejor manera la segunda línea amarilla que corresponde al segundo pico de amplitud para los distintos valores del tiempo.             
 
