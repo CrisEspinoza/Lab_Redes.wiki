@@ -42,7 +42,6 @@
 
       * Como se ha mencionado anteriormente para un audio distinto, se verifica que la transformada de fourier está bien, pues tanto este gráfico como el de la transformada coinciden a la perfección y se verifica nuevamente la reversibilidad de esta operación
 
-
   * Gráfico Amplitud [dB] v/s Frecuencia [Hz] (Utilizando filtro paso bajo)
 
     * Tener en cuenta que en esta sección tendremos 3 gráficos distintos correspondientes a cada uno de los casos que se describieron al iniciar la prueba
