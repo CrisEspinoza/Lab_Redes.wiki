@@ -5,7 +5,6 @@
 
 * Dado los parámetros anteriores se obtienen los siguientes gráficos
    * Gráfico Amplitud[dB] v/s Tiempo [s]
-      [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20audio%20original.png]] | [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20audio%20original.png]]
       [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20audio%20original.png]]
    
       * Este gráfico muestra el audio original en términos del tiempo y su amplitud, mostrando cómo la señal va cambiando en el tiempo.
