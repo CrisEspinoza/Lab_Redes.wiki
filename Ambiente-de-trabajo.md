@@ -1,10 +1,10 @@
 * En esta seccion tendremos la descripción del paso a paso que debemos seguir para poder tener un ambiente de desarrollo completo, para poder utilizar nuestro programa de una manera facil y eficiente.
 
+* Uno de los primeros requisitos que contemplamos es estar trabajando en un sistema operativo Linux.
+
   * Describiremos el paso a paso que se debe seguir: 
 
-    * Paso 1: Asumiendo que estamos operando en un sistema operativo Linux
- 
-      * Actualizamos nuestro sistema, de la siguiente manera como se aprecia en la imagen de acontianuación 
+    * Paso 1: Actualizamos nuestro sistema, de la siguiente manera como se aprecia en la imagen de acontianuación 
          [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/InstruccionesDeUso/Ambiente%20de%20desarrollo/imagen1.png]]
 
     * Paso 2: Actualizamos y instalamos los programas que trae por defecto el sistema operativo Linux, de la siguiente forma: 
