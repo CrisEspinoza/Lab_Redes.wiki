@@ -23,9 +23,9 @@
 
       * Este gráfico al analizar corresponde al gráfico que describe las características del audio, por un lado en el eje y la amplitud de la señal, y por el otro lado los tiempos de reproducción del audio para cada amplitud. Independiente de la combinación de parámetros  es el mismo gráfico para los tres conjuntos de parámetros de entrada.
 
-  * Gráfico Amplitud[dB] v/s Frecuencia[Hz] 
+  * Gráfico Amplitud[dB] v/s Frecuencia[Hz]
 
-   [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20fsk-snr%3D10%20aplicando%20T.Fourier_10000.0_14.0.png]]
+     [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/Salida/Sonido:%20fsk-snr%3D10%20aplicando%20T.Fourier_10000.0_14.0.png]]
 
       * Es posible observar que existen dos picos de amplitud de la señal de la transformada, los cuales se dan alrededor de los 5000 Hz y 7000 Hz, para los demás puntos la señal tiende más bien a ser constante. Este gráfico es el mismo para los distintos filtros definidos
 
