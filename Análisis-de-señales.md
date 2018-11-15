@@ -8,7 +8,7 @@
 
   * [Procedimiento experimental](https://github.com/CrisEspinoza/Lab_Redes/wiki/Procedimiento-Experimental)
 
-* Análisis de resultados: Expondremos 3 pruebas que se realizaron para comparar los resultados ingresando parámetros distintos para el filtro de paso bajo utilizado para las señales.
+* **Análisis de resultados**: Expondremos 3 pruebas que se realizaron para comparar los resultados ingresando parámetros distintos para el filtro de paso bajo utilizado para las señales.
 
   * [Análisis 1](https://github.com/CrisEspinoza/Lab_Redes/wiki/Analisis-1)
   * [Análisis 2](https://github.com/CrisEspinoza/Lab_Redes/wiki/Analisis-2)
