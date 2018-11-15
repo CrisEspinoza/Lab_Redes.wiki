@@ -12,8 +12,8 @@ Y por ultimo, cada una sección de entrega tendrá sus instrucciones de uso para
 
 
 ## Objetivos:
-     * Objetivos Generales:
-     * Objetivos Específicos:
+     **Objetivos Generales:**
+     **Objetivos Específicos:**
 
 
 * _**A continuación les dejamos cada uno de los sucesos a desarrollar durante el transcurso del proyecto**_
