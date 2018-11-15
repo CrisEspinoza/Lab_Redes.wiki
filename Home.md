@@ -8,15 +8,6 @@
 
 * lala
 
-## Problema
-
-Este grupo se encuentra encargado de desarrollar el problema con el tópico de **"Transmisión de audio mediante un par de walkie talkies"**
-
-El cual consiste principalmente en transformar un texto a audio y este pasarlo mediante audio por medio de " walkie tolkies ". El receptor debe procesar el audio y realizar una transformación inversa, así pudiendo poder regenerar el texto enviado vía audio. 
-
-Las herramientas digitales de Código utilizadas son de código abierto, además se caracterizan por tener alto potencial de re-utilización y alto impacto en el desarrollo. 
-
-
 
 ## Introducción 
 
@@ -28,6 +19,18 @@ Las herramientas digitales de Código utilizadas son de código abierto, además
 
    * Objetivos Específicos
 
+
+## Problema
+
+Este grupo se encuentra encargado de desarrollar el problema con el tópico de **"Transmisión de audio mediante un par de walkie talkies"**
+
+El cual consiste principalmente en transformar un texto a audio y este pasarlo mediante audio por medio de " walkie tolkies ". El receptor debe procesar el audio y realizar una transformación inversa, así pudiendo poder regenerar el texto enviado vía audio. 
+
+## Herramientas
+
+En el siguiente link se realiza una pequeña explicacion de cada una de las herramientas que se van a utilizar para el desarrollo del problema planteado anteriormente
+
+   * [Herramientas de desarrollo](https://github.com/CrisEspinoza/Lab_Redes/wiki/Herramientas-de-desarrollo)
 
 ## Desarrollo
 
@@ -44,5 +47,4 @@ Y por ultimo, cada una sección de entrega tendrá sus instrucciones de uso para
   * **[Protocolos de red y prototipado final](https://github.com/CrisEspinoza/Lab_Redes/wiki/Recepci%C3%B3n-y-demodulaci%C3%B3n)**
 
 ## Recursos
-* [Herramientas de desarrollo](https://github.com/CrisEspinoza/Lab_Redes/wiki/Herramientas-de-desarrollo)
 * [Ambiente de trabajo](https://github.com/CrisEspinoza/Lab_Redes/wiki/Ambiente-de-trabajo)
