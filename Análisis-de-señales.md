@@ -20,5 +20,5 @@
 
 Tenemos que ... bla bla 
 
-## Requisitos
-* [Instrucciones de uso](https://github.com/CrisEspinoza/Lab_Redes/wiki/Intrucciones-de-uso)
+## Intrucciones
+* [Manual de usuario](https://github.com/CrisEspinoza/Lab_Redes/wiki/Manual-de-usuario)
