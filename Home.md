@@ -1,5 +1,15 @@
 ## ¡Bienvenido al repositorio del _Grupo 3_  ! 
 
+## Contexto
+
+* lala
+
+## Motivación
+
+* lala
+
+## Problema
+
 Este grupo se encuentra encargado de desarrollar el software con el tópico de **"Transmisión de audio mediante un par de walkie talkies"**
 
 Las herramientas digitales de Código utilizadas son de código abierto, además se caracterizan por tener alto potencial de re-utilización y alto impacto en el desarrollo. 
@@ -8,14 +18,16 @@ En esta wiki te informarte del paso a paso que se va realizando para llegar a la
 
 Y por ultimo, cada una sección de entrega tendrá sus instrucciones de uso para poder hacer un buen uso del material que se entregara a la finalización de cada una de las etapas.
 
-## Introducción: 
 
+## Introducción 
 
-## Objetivos:
+* lala 
 
-     * **Objetivos Generales:
+## Objetivos
 
-     * **Objetivos Específicos:
+   * Objetivos Generales
+
+   * Objetivos Específicos
 
 
 * _**A continuación les dejamos cada uno de los sucesos a desarrollar durante el transcurso del proyecto**_
