@@ -10,13 +10,12 @@
 
 ## Problema
 
-Este grupo se encuentra encargado de desarrollar el software con el tópico de **"Transmisión de audio mediante un par de walkie talkies"**
+Este grupo se encuentra encargado de desarrollar el problema con el tópico de **"Transmisión de audio mediante un par de walkie talkies"**
+
+El cual consiste principalmente en transformar un texto a audio y este pasarlo mediante audio por medio de " walkie tolkies ". El receptor debe procesar el audio y realizar una transformación inversa, así pudiendo poder regenerar el texto enviado vía audio. 
 
 Las herramientas digitales de Código utilizadas son de código abierto, además se caracterizan por tener alto potencial de re-utilización y alto impacto en el desarrollo. 
 
-En esta wiki te informarte del paso a paso que se va realizando para llegar a la finalización del proyecto. Además, de contener información de cada una de las entregas que se realizaran, con una pequeña explicación de los procesos realizados y su respectiva interpretación de los datos y/o gráficos obtenidos en sus resultados finales.
-
-Y por ultimo, cada una sección de entrega tendrá sus instrucciones de uso para poder hacer un buen uso del material que se entregara a la finalización de cada una de las etapas.
 
 
 ## Introducción 
@@ -32,7 +31,11 @@ Y por ultimo, cada una sección de entrega tendrá sus instrucciones de uso para
 
 ## Desarrollo
 
-* _**A continuación les dejamos cada uno de los sucesos a desarrollar durante el transcurso del proyecto**_
+En una primera instancia describiremos una " Wiki ", realizada en el mismo repositorio la cual te informara del paso a paso que se va realizando para llegar a la finalización del proyecto. Además, de contener información de cada una de las entregas que se realizaran, con una pequeña explicación de los procesos realizados y su respectiva interpretación de los datos y/o gráficos obtenidos en sus resultados finales.
+
+Y por ultimo, cada una sección de entrega tendrá sus instrucciones de uso para poder hacer un buen uso del material que se entregara a la finalización de cada una de las etapas.
+
+* _**Además, les dejamos los link de cada uno de los sucesos a desarrollar durante el transcurso del proyecto**_
 
   * **[Análisis de señales](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-de-se%C3%B1ales)**
   * **[Codificación y modulación digital](https://github.com/CrisEspinoza/Lab_Redes/wiki/Codificaci%C3%B3n-y-modulaci%C3%B3n-digital)**
