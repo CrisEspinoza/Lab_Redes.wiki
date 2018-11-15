@@ -1,6 +1,6 @@
 ## ¡Bienvenido al repositorio del _Grupo 3_  ! 
 
-Este grupo se encuentra encargado de desarrollar el software con el tópico de **"Transmision de audio mediante un par de walkie talkies"**
+Este grupo se encuentra encargado de desarrollar el software con el tópico de **"Transmisión de audio mediante un par de walkie talkies"**
 
 Las herramientas digitales de Código utilizadas son de código abierto, además se caracterizan por tener alto potencial de re-utilización y alto impacto en el desarrollo. 
 
@@ -13,8 +13,9 @@ Y por ultimo, cada una sección de entrega tendrá sus instrucciones de uso para
 
 ## Objetivos:
 
-     - Objetivos Generales:
-     - Objetivos Específicos:
+     * **Objetivos Generales:
+
+     * **Objetivos Específicos:
 
 
 * _**A continuación les dejamos cada uno de los sucesos a desarrollar durante el transcurso del proyecto**_
