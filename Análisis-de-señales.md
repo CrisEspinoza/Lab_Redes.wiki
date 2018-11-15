@@ -4,11 +4,11 @@
 
  * En un siguiente paso, realizamos un filtro paso bajo, para luego de eso realizar el nuevo gráfico que representa al espectrograma, con el de aplicar la transformada de fourier inversa para volver al audio original sin perder información.
 
-* A continuación dejaremos en claro el procedimiento que adoptamos:
+* A continuación dejaremos en claro el procedimiento que adoptamos y una pequeña explicación de cada uno de los pasos utilizados:
 
   * [Procedimiento experimental](https://github.com/CrisEspinoza/Lab_Redes/wiki/Procedimiento-Experimental)
 
-* Análisis de resultados:
+* Análisis de resultados: Expondremos 3 pruebas que se realizaron para comparar los resultados ingresando parámetros distintos para el filtro de paso bajo utilizado para las señales.
 
   * [Análisis 1](https://github.com/CrisEspinoza/Lab_Redes/wiki/Analisis-1)
   * [Análisis 2](https://github.com/CrisEspinoza/Lab_Redes/wiki/Analisis-2)
