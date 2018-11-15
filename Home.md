@@ -8,10 +8,10 @@ En esta wiki te informarte del paso a paso que se va realizando para llegar a la
 
 Y por ultimo, cada una sección de entrega tendrá sus instrucciones de uso para poder hacer un buen uso del material que se entregara a la finalización de cada una de las etapas.
 
-## * Introducción: 
+## Introducción: 
 
 
-## * Objetivos
+## Objetivos:
      * Objetivos Generales:
      * Objetivos Específicos:
 
