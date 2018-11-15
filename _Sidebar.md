@@ -2,11 +2,13 @@
 * Entregables
 
   * **[Análisis de señales](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-de-se%C3%B1ales)**
-    * Pruebas 
-      * **[Prueba 1](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-1)**
-      * **[Prueba 2](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-2)**
-      * **[Prueba 3](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-3)**
-    * **[Intrucciones de uso](https://github.com/CrisEspinoza/Lab_Redes/wiki/Intrucciones-de-uso)**
+    * Procedimiento
+      * **[Procedimiento Experimental](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-1)**
+    * Análisis
+      * **[Análisis 1](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-1)**
+      * **[Análisis 2](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-2)**
+      * **[Análisis 3](https://github.com/CrisEspinoza/Lab_Redes/wiki/Prueba-3)**
+    * **[Instrucciones de uso](https://github.com/CrisEspinoza/Lab_Redes/wiki/Intrucciones-de-uso)**
   * **[Codificación y modulación digital](https://github.com/CrisEspinoza/Lab_Redes/wiki/Codificaci%C3%B3n-y-modulaci%C3%B3n-digital)**
   * **[ Recepción y demodulación ](https://github.com/CrisEspinoza/Lab_Redes/wiki/Protocolos-de-enlace-y-acceso-al-medio)**
   * **[ Protocolos de enlace y acceso al medio](https://github.com/CrisEspinoza/Lab_Redes/wiki/Protocolos-de-red-y-prototipado-final)**
