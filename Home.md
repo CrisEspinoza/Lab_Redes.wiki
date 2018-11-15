@@ -46,5 +46,5 @@ Y por ultimo, cada una sección de entrega tendrá sus instrucciones de uso para
   * **[ Protocolos de enlace y acceso al medio](https://github.com/CrisEspinoza/Lab_Redes/wiki/Protocolos-de-red-y-prototipado-final)**
   * **[Protocolos de red y prototipado final](https://github.com/CrisEspinoza/Lab_Redes/wiki/Recepci%C3%B3n-y-demodulaci%C3%B3n)**
 
-## Recursos
+## Información Adicional
 * [Ambiente de trabajo](https://github.com/CrisEspinoza/Lab_Redes/wiki/Ambiente-de-trabajo)
