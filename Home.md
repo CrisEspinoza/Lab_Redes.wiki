@@ -30,6 +30,8 @@ Y por ultimo, cada una sección de entrega tendrá sus instrucciones de uso para
    * Objetivos Específicos
 
 
+## Desarrollo
+
 * _**A continuación les dejamos cada uno de los sucesos a desarrollar durante el transcurso del proyecto**_
 
   * **[Análisis de señales](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-de-se%C3%B1ales)**
