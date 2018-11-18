@@ -7,7 +7,6 @@
     * Análisis
       * **[Análisis 1](https://github.com/CrisEspinoza/Lab_Redes/wiki/Análisis-1)**
       * **[Análisis 2](https://github.com/CrisEspinoza/Lab_Redes/wiki/Análisis-2)**
-      * **[Análisis 3](https://github.com/CrisEspinoza/Lab_Redes/wiki/Análisis-3)**
     * **[Manual de usuario](https://github.com/CrisEspinoza/Lab_Redes/wiki/Manual-de-usuario)**
   * **[Codificación y modulación digital](https://github.com/CrisEspinoza/Lab_Redes/wiki/Codificaci%C3%B3n-y-modulaci%C3%B3n-digital)**
   * **[ Recepción y demodulación ](https://github.com/CrisEspinoza/Lab_Redes/wiki/Protocolos-de-enlace-y-acceso-al-medio)**
