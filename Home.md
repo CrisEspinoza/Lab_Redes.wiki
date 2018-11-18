@@ -2,7 +2,7 @@
 
 ## Contexto
 
-* El presente trabajo se desarrolla en el marco del primera etapa del laboratorio experimental de la asignatura Redes de Computadores, labor que es realizada por un grupo de 3 estudiantes, correspondiente al grupo Nro3. El problema subyacente se desarrolla en el contexto del intercambio de información o datos en un formato determinado a través de una señal de audio, entre dos puntos o nodos utilizando para ello un canal definido.
+El presente trabajo se desarrolla en el marco del desarrollo del laboratorio experimental de la asignatura Redes de Computadores, labor que es realizada por un grupo de 3 estudiantes, correspondiente al grupo Numero 3. El problema subyacente se desarrolla en el contexto del intercambio de información o datos en un formato determinado a través de una señal de audio, entre dos puntos o nodos utilizando para ello un canal definido, considerando en la implementación factores externos a la señal tales como el ruido.
 
 ## Motivación
 
