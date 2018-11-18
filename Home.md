@@ -23,11 +23,11 @@ Considerando lo anterior mencionado, se da paso al desarrollo del proyecto el cu
 ## Objetivos
 
    * Objetivos Generales
-      * Implementar un sistema de comunicación
-      * Transmitir texto a través de un par walkie talkie
+      * Implementar un sistema de comunicación.
+      * Transmitir texto a través de un par walkie talkie.
 
    * Objetivos Específicos
-      * Transformar texto en audio
+      * Transformar texto en audio.
       * Analizar audio a través de gráficos del dominio del tiempo, del dominio de la frecuencia y para este utilizando la 
         transformada de Fourier y la anti transformada, y además obtener un espectrograma.
       * Aplicar filtros al audio, como pasa bajo, pasa alto y pasa banda, graficar y analizar los datos obtenidos.
