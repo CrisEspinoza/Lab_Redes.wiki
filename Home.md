@@ -6,12 +6,12 @@
 
 ## Motivación
 
-* lala
+La motivación principal del proyecto es cumplir el objetivo de implementar un sistema de comunicación digital que logre transmitir un texto cualquiera a través de los walkie talkie, poniendo en practica los conocimientos teóricos aprendidos en el curso de redes de computadores y comparar lo obtenido con la teoría, y así entender de mejor manera los conceptos e investigar si es necesario.
 
 
 ## Introducción 
 
-La comunicación digital es la transferencia física de los datos (un flujo de bits digitales) sobre un punto de punto-a-o medio de transmisión punto a multipunto. Ejemplos de tales medios son hilos de cobre, fibras ópticas, medios de comunicación inalámbrica, y medios de almacenamiento. Los datos se representan a menudo como una señal electro-magnético.
+La comunicación digital es la transferencia física de los datos (un flujo de bits digitales) sobre un medio de transmisión para luego ser recibido e interpretados por un receptor. Ejemplos de tales medios son hilos de cobre, fibras ópticas, medios de comunicación inalámbrica, y medios de almacenamiento. Los datos se representan a menudo como una señal electro-magnético.
 
 Los datos transmitidos pueden ser mensajes digitales procedentes de una fuente de datos, por ejemplo un ordenador o un teclado. También puede ser señal de análoga como una llamada telefónica o una señal de vídeo, digitalizado en un flujo de bits.
 
@@ -29,7 +29,7 @@ Considerando lo anterior mencionado, se da paso al desarrollo del proyecto el cu
    * Objetivos Específicos
       * Transformar texto en audio
       * Analizar audio a través de gráficos del dominio del tiempo, del dominio de la frecuencia y para este utilizando la 
-        transformada de Fourier y un espectrograma.
+        transformada de Fourier y la anti transformada, y además obtener un espectrograma.
       * Aplicar filtros al audio, como pasa bajo, pasa alto y pasa banda, graficar y analizar los datos obtenidos.
       * Aplicar modulación al audio graficar y analizar los datos obtenidos.
       * Realizar proceso inverso para obtener el texto original.
