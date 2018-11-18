@@ -2,7 +2,7 @@
 
 ## Contexto
 
-* lala
+* El presente trabajo se desarrolla 
 
 ## Motivación
 
