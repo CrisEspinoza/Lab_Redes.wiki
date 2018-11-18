@@ -14,7 +14,6 @@
 
     * [Análisis 1](https://github.com/CrisEspinoza/Lab_Redes/wiki/Análisis-1)
     * [Análisis 2](https://github.com/CrisEspinoza/Lab_Redes/wiki/Análisis-2)
-    * [Análisis 3](https://github.com/CrisEspinoza/Lab_Redes/wiki/Análisis-3)
 
 ## Conclusiones
 
