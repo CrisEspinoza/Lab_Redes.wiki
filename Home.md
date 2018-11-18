@@ -12,8 +12,11 @@
 ## Introducción 
 
 * La comunicación digital es la transferencia física de los datos (un flujo de bits digitales) sobre un punto de punto-a-o medio de transmisión punto a multipunto. Ejemplos de tales medios son hilos de cobre, fibras ópticas, medios de comunicación inalámbrica, y medios de almacenamiento. Los datos se representan a menudo como una señal electro-magnético.
+
 Los datos transmitidos pueden ser mensajes digitales procedentes de una fuente de datos, por ejemplo un ordenador o un teclado. También puede ser señal de análoga como una llamada telefónica o una señal de vídeo, digitalizado en un flujo de bits.
+
 La comunicación digital permite que los datos a transmitir sean de una manera eficiente a través de la utilización de la información codificada digitalmente enviado a través de señales de datos. Estas señales de datos son fácilmente comprimidos y, como tal, puede ser transmitido con precisión y velocidad.
+
 Considerando lo anterior mencionado, se da paso al desarrollo del proyecto el cual consiste en implementar un sistema digital de comunicaciones, que permita transmitir texto utilizando un par de walkie talkies como canal o medio. Para esto se deben seguir todos los bloques que implique el sistema de comunicación digital para así lograr el envío y recepción de los datos del texto utilizando modulaciones digitales a través de los walkie talkie, considerando las dificultades que tiene el medio.
 
 
