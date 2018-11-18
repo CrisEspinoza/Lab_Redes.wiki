@@ -2,7 +2,7 @@
 
 ## Contexto
 
-* El presente trabajo se desarrolla 
+* El presente trabajo se desarrolla en el marco del primera etapa del laboratorio experimental de la asignatura Redes de Computadores, labor que es realizada por un grupo de 3 estudiantes, correspondiente al grupo Nro3. El problema subyacente se desarrolla en el contexto del intercambio de información o datos en un formato determinado a través de una señal de audio, entre dos puntos o nodos utilizando para ello un canal definido.
 
 ## Motivación
 
@@ -15,7 +15,7 @@ La comunicación digital es la transferencia física de los datos (un flujo de b
 
 Los datos transmitidos pueden ser mensajes digitales procedentes de una fuente de datos, por ejemplo un ordenador o un teclado. También puede ser una señal análoga como una llamada telefónica o una señal de vídeo, digitalizado en un flujo de bits.
 
-La comunicación digital permite que los datos a transmitir sean de una manera eficiente a través de la utilización de la información codificada digitalmente enviado a través de señales de datos. Estas señales de datos son fácilmente comprimidos y, como tal, puede ser transmitido con precisión y velocidad.
+La comunicación digital permite que los datos a transmitir sean de una manera eficiente a través de la utilización de la información codificada digital-mente enviado a través de señales de datos. Estas señales de datos son fácilmente comprimidos y, como tal, puede ser transmitido con precisión y velocidad.
 
 Considerando lo anterior mencionado, se da paso al desarrollo del proyecto el cual consiste en implementar un sistema digital de comunicaciones, que permita transmitir texto utilizando un par de walkie talkies como canal o medio. Para esto se deben seguir todos los bloques que implique el sistema de comunicación digital para lograr el envío y recepción de los datos del texto, utilizando modulaciones digitales a través de los walkie talkie, considerando además las dificultades que tiene el medio.
 
@@ -39,11 +39,11 @@ Considerando lo anterior mencionado, se da paso al desarrollo del proyecto el cu
 
 Este grupo se encuentra encargado de desarrollar el problema con el tópico de **"Transmisión de audio mediante un par de walkie talkies"**
 
-El cual consiste principalmente en transformar un texto a audio y este pasarlo mediante audio por medio de " walkie tolkies ". El receptor debe procesar el audio y realizar una transformación inversa, así pudiendo poder regenerar el texto enviado vía audio. 
+El cual consiste principalmente en transformar un texto a audio y este pasarlo mediante audio por medio de " walkie talkies ". El receptor debe procesar el audio y realizar una transformación inversa, así pudiendo poder regenerar el texto enviado vía audio. 
 
 ## Herramientas
 
-En el siguiente link se realiza una pequeña explicacion de cada una de las herramientas que se van a utilizar para el desarrollo del problema planteado anteriormente
+En el siguiente link se realiza una pequeña explicación de cada una de las herramientas que se van a utilizar para el desarrollo del problema planteado anteriormente
 
    * [Herramientas de desarrollo](https://github.com/CrisEspinoza/Lab_Redes/wiki/Herramientas-de-desarrollo)
 
