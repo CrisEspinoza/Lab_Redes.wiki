@@ -13,7 +13,7 @@ La motivación principal del proyecto es cumplir el objetivo de implementar un s
 
 La comunicación digital es la transferencia física de los datos (un flujo de bits digitales) sobre un medio de transmisión para luego ser recibido e interpretados por un receptor. Ejemplos de tales medios son hilos de cobre, fibras ópticas, medios de comunicación inalámbrica, y medios de almacenamiento. Los datos se representan a menudo como una señal electro-magnético.
 
-Los datos transmitidos pueden ser mensajes digitales procedentes de una fuente de datos, por ejemplo un ordenador o un teclado. También puede ser señal de análoga como una llamada telefónica o una señal de vídeo, digitalizado en un flujo de bits.
+Los datos transmitidos pueden ser mensajes digitales procedentes de una fuente de datos, por ejemplo un ordenador o un teclado. También puede ser una señal análoga como una llamada telefónica o una señal de vídeo, digitalizado en un flujo de bits.
 
 La comunicación digital permite que los datos a transmitir sean de una manera eficiente a través de la utilización de la información codificada digitalmente enviado a través de señales de datos. Estas señales de datos son fácilmente comprimidos y, como tal, puede ser transmitido con precisión y velocidad.
 
