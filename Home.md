@@ -11,7 +11,7 @@
 
 ## Introducción 
 
-* La comunicación digital es la transferencia física de los datos (un flujo de bits digitales) sobre un punto de punto-a-o medio de transmisión punto a multipunto. Ejemplos de tales medios son hilos de cobre, fibras ópticas, medios de comunicación inalámbrica, y medios de almacenamiento. Los datos se representan a menudo como una señal electro-magnético.
+La comunicación digital es la transferencia física de los datos (un flujo de bits digitales) sobre un punto de punto-a-o medio de transmisión punto a multipunto. Ejemplos de tales medios son hilos de cobre, fibras ópticas, medios de comunicación inalámbrica, y medios de almacenamiento. Los datos se representan a menudo como una señal electro-magnético.
 
 Los datos transmitidos pueden ser mensajes digitales procedentes de una fuente de datos, por ejemplo un ordenador o un teclado. También puede ser señal de análoga como una llamada telefónica o una señal de vídeo, digitalizado en un flujo de bits.
 
