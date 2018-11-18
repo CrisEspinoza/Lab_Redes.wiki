@@ -17,7 +17,7 @@
 
 ## Conclusiones
 
-Tenemos que ... bla bla 
+
 
 ## Instrucciones
 * [Manual de usuario](https://github.com/CrisEspinoza/Lab_Redes/wiki/Manual-de-usuario)
