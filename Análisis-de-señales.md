@@ -17,7 +17,8 @@
 
 ## Conclusiones
 
-
+Concluyendo el trabajo finalizado tenemos que en base a los objetivos planteados al inicio del proyecto, tenemos que cumplimos con la base del proyecto que nos va a permitir trabajar en ello, dentro de las tareas destacadas finalizadas tenemos el proyecto base terminado, la lectura de un audio y obtener su transformada de Fourier, espectrograma y una seria de filtros que se pudieron aplicar en la base del audio. 
+En términos generales tenemos que logramos el avance propuesto en la entrega número 1, cumpliendo con el 100% de las tareas propuesta y obteniendo resultados aceptables a lo largo del trabajo realizado.
 
 ## Instrucciones
 * [Manual de usuario](https://github.com/CrisEspinoza/Lab_Redes/wiki/Manual-de-usuario)
