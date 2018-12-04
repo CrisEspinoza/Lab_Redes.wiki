@@ -1,8 +1,10 @@
 ## ¡Bienvenido a la segunda entrega correspondiente a **Codificación y modulación digital** !
 
- * En esta primera parte del laboratorio nos dedicamos a la lectura del audio con el fin de poder realizar la representación gráfica de él. Luego procedimos a aplicar la transformada de fourier al audio con el fin de poder obtener el gráfico, obtenido así los resultados esperados. Por ultimo, tomamos dicho resultado para poder generar el espectrograma del audio.
+ * Esta segunda parte del laboratorio se divide en dos partes, la primera consta de una modulacion y demodulacion Analogicas, y la segunda una Digital
 
- * En un siguiente paso, realizamos un filtro paso bajo, para luego de eso realizar el nuevo gráfico que representa al espectrograma, con el de aplicar la transformada de fourier inversa para volver al audio original sin perder información.
+* Para el caso analogico, en primer lugar se aplica una modulación por amplitud AM, y modulación por frecuencia FM al audio de entrada, esto se realiza multiplicando la señal moduladora por una señal pura sinusoidal,  la cual toma el papel de señal portadora o "carrier", para el caso de la modulacion AM, para el caso de la modulacion FM...
+
+ * Para la segunda parte analógica se realiza la demodulación AM, de la señal modulada del punto anterior, esto se realiza multiplicando la señal modulada por la misma señal pura sinusoidal que se utilizo para la modulación, a esta señal resultante se le aplica un filtro paso bajo, con el fin de eliminar el resto que queda de audio producto de la demodulación. Finalmente se reproduce el audio modulado y se compara con el audio original antes de la modulación respectiva
 
 * A continuación dejaremos en claro el procedimiento que adoptamos y una pequeña explicación de cada uno de los pasos utilizados:
 
