@@ -4,7 +4,7 @@
 
 * Para el caso analogico, en primer lugar se aplica una modulación por amplitud AM, y modulación por frecuencia FM al audio de entrada, esto se realiza multiplicando la señal moduladora por una señal pura sinusoidal,  la cual toma el papel de señal portadora o "carrier", esto en la modulación AM, para el caso de la modulacion FM...
 
- * Para la segunda parte analógica se realiza la demodulación AM, de la señal modulada del punto anterior, esto se realiza multiplicando la señal modulada por la misma señal pura sinusoidal que se utilizo para la modulación, a esta señal resultante se le aplica un filtro paso bajo, con el fin de eliminar el resto que queda de audio producto de la demodulación. Finalmente se reproduce el audio modulado y se compara con el audio original antes de la modulación respectiva
+ * Para la segunda parte analógica se realiza la demodulación AM de la señal modulada del punto anterior, esto se realiza multiplicando la señal modulada por la misma señal pura sinusoidal que se utilizo para la modulación, a esta señal resultante se le aplica un filtro paso bajo, con el fin de eliminar el resto que queda de audio producto de la demodulación. Finalmente se reproduce el audio demodulado y se compara con el audio original antes de la modulación respectiva
 
 * A continuación dejaremos en claro el procedimiento que adoptamos y una pequeña explicación de cada uno de los pasos utilizados:
 
