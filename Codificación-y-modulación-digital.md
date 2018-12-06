@@ -8,14 +8,14 @@
 
 * A continuación dejaremos en claro el procedimiento que adoptamos y una pequeña explicación de cada uno de los pasos utilizados:
 
-  * [Procedimiento experimental](https://github.com/CrisEspinoza/Lab_Redes/wiki/Procedimiento-Experimental)
+  * [Procedimiento experimental](https://github.com/CrisEspinoza/Lab_Redes/wiki/Procedimiento-Experimental-Codificacionymodulacion)
 
 * **Análisis de resultados** 
 
-  * Expondremos 3 pruebas que se realizaron para comparar los resultados ingresando parámetros distintos para el filtro de paso bajo utilizado para las señales.
+  * Expondremos 2 pruebas que se realizaron para comparar los resultados ingresando parámetros distintos para el filtro de paso bajo utilizado para las señales.
 
-    * [Análisis 1](https://github.com/CrisEspinoza/Lab_Redes/wiki/Análisis-1)
-    * [Análisis 2](https://github.com/CrisEspinoza/Lab_Redes/wiki/Análisis-2)
+    * [Análisis 1](https://github.com/CrisEspinoza/Lab_Redes/wiki/Análisis-1-Parte-2)
+    * [Análisis 2](https://github.com/CrisEspinoza/Lab_Redes/wiki/Análisis-2-Parte-2)
 
 ## Conclusiones
 
@@ -25,7 +25,3 @@ En términos generales tenemos que logramos el avance propuesto en la entrega n�
 
 ## Instrucciones
 * [Manual de usuario](https://github.com/CrisEspinoza/Lab_Redes/wiki/Manual-de-usuario)
-
-
-## Requisitos
-* [Instrucciones de uso](http://code.iadb.org/about)
