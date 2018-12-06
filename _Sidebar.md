@@ -12,10 +12,10 @@
     * Analogico
       * **[Modulacion y Demodulación](https://github.com/CrisEspinoza/Lab_Redes/wiki/Procedimiento-Experimental-de-Modulaci%C3%B3n-y-Demodulaci%C3%B3n-AM)**
       * **[Modulación FM](https://github.com/CrisEspinoza/Lab_Redes/wiki/Procedimiento-Experimental-de-Modulaci%C3%B3n-FM)** 
-      * Análisis
-        * Análisis 1 - AM (Modulación y demodulación) 
-        * Análisis 2 - AM (Modulación y demodulación)
-        * Análisis 3 - FM (Modulación)
+    * Análisis
+      * Análisis 1 - AM (Modulación y demodulación) 
+      * Análisis 2 - AM (Modulación y demodulación)
+      * Análisis 3 - FM (Modulación)
     * Digital
   * **[ Recepción y demodulación ](https://github.com/CrisEspinoza/Lab_Redes/wiki/Protocolos-de-enlace-y-acceso-al-medio)**
   * **[ Protocolos de enlace y acceso al medio](https://github.com/CrisEspinoza/Lab_Redes/wiki/Protocolos-de-red-y-prototipado-final)**
