@@ -24,4 +24,4 @@ Dentro de las tarea destacadas que están en un estatus de finalizada tenemos, l
 En términos generales tenemos que logramos el avance propuesto en la entrega número 1, cumpliendo con el 100% de las tareas propuesta y obteniendo resultados aceptables a lo largo del trabajo realizado.
 
 ## Instrucciones
-* [Manual de usuario](https://github.com/CrisEspinoza/Lab_Redes/wiki/Manual-de-usuario)
+* [Manual de usuario](https://github.com/CrisEspinoza/Lab_Redes/wiki/Manual-de-usuario-Modulación)
