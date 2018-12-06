@@ -8,7 +8,7 @@
 
 * A continuación dejaremos en claro el procedimiento que adoptamos y una pequeña explicación de cada uno de los pasos utilizados:
 
-  * [Procedimiento experimental](https://github.com/CrisEspinoza/Lab_Redes/wiki/Procedimiento-Experimental-Codificacionymodulacion)
+  * [Procedimiento experimental](https://github.com/CrisEspinoza/Lab_Redes/wiki/Procedimiento-Experimental-Codificación)
 
 * **Análisis de resultados** 
 
