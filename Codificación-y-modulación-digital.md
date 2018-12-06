@@ -14,8 +14,8 @@
 
   * Expondremos 2 pruebas que se realizaron para comparar los resultados ingresando parámetros distintos para el filtro de paso bajo utilizado para las señales.
 
-    * [Análisis 1](https://github.com/CrisEspinoza/Lab_Redes/wiki/Análisis 2 de modulación)
-    * [Análisis 2](https://github.com/CrisEspinoza/Lab_Redes/wiki/Análisis 2 de modulación)
+    * [Análisis 1](https://github.com/CrisEspinoza/Lab_Redes/wiki/Análisis-1-de-modulación)
+    * [Análisis 2](https://github.com/CrisEspinoza/Lab_Redes/wiki/Análisis-2-de-modulación)
 
 ## Conclusiones
 
