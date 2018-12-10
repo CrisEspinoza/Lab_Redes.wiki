@@ -2,9 +2,9 @@ A continuación se explica el procedimiento que constituye la modulación FM, es
 
 * Nombre Audio (Señal Moduladora): handel (hallelujah)
 
-* Señal portadora: Coseno (Variando la frecuencia, según formula)
+* Señal portadora: Coseno
 
-* Formula: 
+* Formula modulación: 
 
   ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/d91c1e793095f3daf72a81745b87fb35211cae21)
 
@@ -15,17 +15,17 @@ Con los datos anteriores se realiza la modulación .
 
 /////////////////////////////////////////////IMAGEN/////////////////////////////////////////////////////////////////
 
-*Como se aprecia en la imagen, hay dos gráficos el primero representa la señal moduladora (audio original) en términos del tiempo y su amplitud, y el segundo gráfico representa la señal modulada con las mismas unidades. En primera instancia no se logra diferenciar nada en el gráfico de la señal modulada, solo se aprecia un rectángulo azul, esto se debe principalmente a que la señal esta a altas frecuencias y cada onda con la misma amplitud, por eso da la sensación de que no hay variación.
+  * Como se aprecia en la imagen, hay dos gráficos el primero representa la señal moduladora (audio original) en términos del tiempo y su amplitud, y el segundo gráfico representa la señal modulada con las mismas unidades. En primera instancia no se logra diferenciar nada en el gráfico de la señal modulada, solo se aprecia un rectángulo azul, esto se debe principalmente a que la señal esta a altas frecuencias y cada onda con la misma amplitud, por eso da la sensación de que no hay variación.
 
 * Gráficos Amplitud[dB] v/s Tiempo[s]
 
 /////////////////////////////////////////////IMAGEN/////////////////////////////////////////////////////////////////
 
-*Estos gráficos representan los mismos datos que los anteriores solo que en esta oportunidad se tomo una muestra pequeña para que se pueda apreciar de mejor forma como funciona la modulación FM. Como se aprecia en la imagen la señal modulada solo varia la frecuencia y esto lo hace base a la señal moduladora, entonces cada vez que la amplitud de la señal moduladora pasa a los valores negativos o mejor dicho cuando la pendiente de la curva se torna negativa, la frecuencia de la señal modulada disminuye y sigue la misma lógica en viceversa y esto se ve claramente en la imagen al comparar los dos gráficos.
+  * Estos gráficos representan los mismos datos que los anteriores solo que en esta oportunidad se tomo una muestra pequeña para que se pueda apreciar de mejor forma como funciona la modulación FM. Como se aprecia en la imagen la señal modulada solo varia la frecuencia y esto lo hace base a la señal moduladora, entonces cada vez que la amplitud de la señal moduladora pasa a los valores negativos o mejor dicho cuando la pendiente de la curva se torna negativa, la frecuencia de la señal modulada disminuye y sigue la misma lógica en viceversa y esto se ve claramente en la imagen al comparar los dos gráficos.
 
 * Gráficos Amplitud[dB] v/s Frecuencia[Hz]
 
 /////////////////////////////////////////////IMAGEN/////////////////////////////////////////////////////////////////
 
-*Estos gráficos representan los espectros de las señales en términos de la frecuencia y su amplitud y para esto se le aplicó la transformada de Fourier. Este gráfico sirve para mostrar como la modulación FM afecta el ancho de banda y como se distribuye la energía y en este caso se ve claramente que ambos gráficos son distintos y esto implica que hay una variación en la distribución de la energía, además generalmente la modulación FM requiere mas ancho de banda por dicha distribución.
+  * Estos gráficos representan los espectros de las señales en términos de la frecuencia y su amplitud y para esto se le aplicó la transformada de Fourier. Este gráfico sirve para mostrar como la modulación FM afecta el ancho de banda y como se distribuye la energía y en este caso se ve claramente que ambos gráficos son distintos y esto implica que hay una variación en la distribución de la energía, además generalmente la modulación FM requiere mas ancho de banda por dicha distribución.
 
