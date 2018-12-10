@@ -14,18 +14,18 @@
 
 * Gráficos Amplitud[dB] v/s Tiempo[s]
 
-/////////////////////////////////////////////IMAGEN/////////////////////////////////////////////////////////////////
+![](https://raw.githubusercontent.com/CrisEspinoza/Lab_Redes/feature/Advance_2/Salida/Grafico%20de%20tiempo%20de%20modulacion%20FM%20de%20audio%20ask-snr%3D5.png)
 
   * Como se aprecia en la imagen, hay dos gráficos el primero representa la señal moduladora (audio original) en términos del tiempo y su amplitud, y el segundo gráfico representa la señal modulada con las mismas unidades. Al igual que en el caso experimental el gráfico de la señal modulada no representa nada, ya que no se logra apreciar los cambios de frecuencia.
 
 * Gráficos Amplitud[dB] v/s Tiempo[s]
 
-/////////////////////////////////////////////IMAGEN/////////////////////////////////////////////////////////////////
+![](https://raw.githubusercontent.com/CrisEspinoza/Lab_Redes/feature/Advance_2/Salida/Grafico%20de%20tiempo%20de%20modulacion%20FM%20de%20audio%20ask-snr%3D5%20extracto.png)
 
   * En esta imagen se muestra una pequeña porción de tiempo de cada señal, mostradas en la imagen anterior para que sea mas fácil observar y comparar los gráficos. Y en este caso se logra apreciar de como la señal modulada, que mantiene constante su amplitud, cambia de frecuencia según como cambie la señal portadora, siendo que en las pendientes negativas o en las bajadas de la curva, la frecuencia disminuye y viceversa. 
 
 * Gráficos Amplitud[dB] v/s Frecuencia[Hz]
 
-/////////////////////////////////////////////IMAGEN/////////////////////////////////////////////////////////////////
+![](https://raw.githubusercontent.com/CrisEspinoza/Lab_Redes/feature/Advance_2/Salida/Grafico%20de%20frecuencia%20de%20modulacion%20FM%20de%20audio%20ask-snr%3D5.png)
 
   * Esta imagen muestra los gráficos en el mundo de las frecuencia de ambas señales, la cual muestra como se distribuye la energía implicando que se utilice mas banda ancha para poder transportar el mensaje. 
