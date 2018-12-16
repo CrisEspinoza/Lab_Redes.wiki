@@ -7,9 +7,7 @@
 * Luego realizada la lectura, y de seleccionar la opción correspondiente a la de modulación AM, resultan los siguientes gráficos.
 
 * Gráficos Amplitud[dB] v/s Tiempo[s]
-Solarized dark             |  Solarized Ocean
-:-------------------------:|:-------------------------:
-![](https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Moduladora_handel.png)  |  ![](https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Portadora_handel.png)
+![alt-text-1](https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Moduladora_handel.png "title-1") ![alt-text-2](https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Portadora_handel.png "title-2")
 
 
 
