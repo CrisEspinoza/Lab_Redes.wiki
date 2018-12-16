@@ -1,1 +1,7 @@
-a
+* Nombre Audio (Señal Moduladora): handel
+
+* Señal portadora: Coseno
+
+* En primera instancia se realiza la lectura del audio respectivo, en este caso corresponde al audio con el nombre "handel"
+
+* Luego realizada la lectura, y de seleccionar la opción correspondiente a la de modulación AM, resultan los siguientes gráficos.
