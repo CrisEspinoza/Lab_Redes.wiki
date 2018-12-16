@@ -2,6 +2,10 @@
 
 * Señal portadora: Coseno | Frecuencia: 100 Hertz
 
+* Filtro paso bajo = 10000 Hetz
+
+* Orden del polinomio = 8
+
 ### Modulación
 
 Con los datos anteriores se realiza la modulación .
@@ -10,13 +14,17 @@ Con los datos anteriores se realiza la modulación .
 
 ![](https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Graficos_Tiempo_Modulacion_AM_Grafico%20de%20tiempo%20de%20se%C3%B1al%20modulada%20de%20Cosenos.png)
 
-  * Estos gráficos representan los mismos datos que los anteriores solo que en esta oportunidad se tomo una muestra pequeña para que se pueda apreciar de mejor forma como funciona la modulación FM. Como se aprecia en la imagen la señal modulada solo varia la frecuencia y esto lo hace base a la señal moduladora, entonces cada vez que la amplitud de la señal moduladora pasa a los valores negativos o mejor dicho cuando la pendiente de la curva se torna negativa, la frecuencia de la señal modulada disminuye y sigue la misma lógica en viceversa y esto se ve claramente en la imagen al comparar los dos gráficos.
+  * Estos gráficos representa cada uno de los cosenos con los cuales se esta trabajando en relación al tiempo, en primera instancia se puede apreciar el coseno que contiene una frecuencia de 7 Hertz, debajo de él, podemos encontrar el coseno que contiene una frecuencia de 100 Hertz. Por ultimo tenemos, el grafico que representa la señal modulada, donde se puede apreciar que la señal portadora se adecua a la forma de la señal moduladora, esto nos entrega nuestra nueva señal modulada. Cambien, podemos apreciar que nuestra función esta con una implementación perfecta, debido a que se puede apreciar de forma clara como se produce el efecto de la modulación AM, que es adecuarse a la amplitud de la señal que estamos transmitiendo.
 
 * Gráficos Amplitud[dB] v/s Frecuencia[Hz]
 
 ![](https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Frecuencia%20modulacion%20AM%20Grafico%20de%20Transformada%20de%20se%C3%B1al%20modulada%20de%20Cosenos.png)
 
-  * Estos gráficos representan los espectros de las señales en términos de la frecuencia y su amplitud y para esto se le aplicó la transformada de Fourier. Este gráfico sirve para mostrar como la modulación FM afecta el ancho de banda y como se distribuye la energía y en este caso se ve claramente que ambos gráficos son distintos y esto implica que hay una variación en la distribución de la energía, además generalmente la modulación FM requiere mas ancho de banda por dicha distribución.
+  * Estos gráficos representan cada una de las señales descritas anteriormente pero en cuanto a su frecuencia, donde en primera instacia podemos apreciar la transformada de fourier del coseno de frecuencia 7 Hertz , a continuación tenemos la transformada de fourier del coseno que esta en una frecuencia de 100 Hertz. Por ultimo, tenemos como se aprecia la transformada de fourier de la señal modulada, donde podemos apreciar que se replica la transformada de fourier de la señal a trasmitir en cada posición de la señal portadora, donde podemos afirmar que la función esta bien implementada, debido a que se puede apreciar de forma clara como se cumplen las condiciones vistas en clases. 
+
+Luego de terminar la modulación del coseno, podemos pasar a realizar la demodulación, con el fin de poder obtener el audio real nuevamente proveniente de las señales que están en juego. ! Increíble pero posible, se puede apreciar a continuación !
+
+### Modulación
 
 
 
