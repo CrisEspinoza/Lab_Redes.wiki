@@ -1,13 +1,28 @@
-A continuación se explica el procedimiento que constituye la modulación y demodulación AM, esto a través de un ejemplo con un determinado audio de prueba, y explicando paso a paso con imágenes el proceder respectivo.
+* Nombre Audio (Señal Moduladora): Coseno | Frecuencia: 7 Hertz
 
-* Nombre Audio (Señal Moduladora): handel (hallelujah)
-* Señal Portadora: Coseno
+* Señal portadora: Coseno | Frecuencia: 100 Hertz
 
-///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-* MODULACIÓN
+### Modulación
 
-Dados los datos anteriores, la modulación genera los siguientes gráficos
+Con los datos anteriores se realiza la modulación .
 
+* Gráficos Amplitud[dB] v/s Tiempo[s]
+
+![](https://raw.githubusercontent.com/CrisEspinoza/Lab_Redes/feature/Advance_2/Salida/Grafico%20de%20tiempo%20de%20modulacion%20FM%20de%20audio%20handel.png)
+
+  * Como se aprecia en la imagen, hay dos gráficos el primero representa la señal moduladora (audio original) en términos del tiempo y su amplitud, y el segundo gráfico representa la señal modulada con las mismas unidades. En primera instancia no se logra diferenciar nada en el gráfico de la señal modulada, solo se aprecia un rectángulo azul, esto se debe principalmente a que la señal esta a altas frecuencias y cada onda con la misma amplitud, por eso da la sensación de que no hay variación.
+
+* Gráficos Amplitud[dB] v/s Tiempo[s]
+
+![](https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Graficos_Tiempo_Modulacion_AM_Grafico%20de%20tiempo%20de%20se%C3%B1al%20modulada%20de%20Cosenos.png)
+
+  * Estos gráficos representan los mismos datos que los anteriores solo que en esta oportunidad se tomo una muestra pequeña para que se pueda apreciar de mejor forma como funciona la modulación FM. Como se aprecia en la imagen la señal modulada solo varia la frecuencia y esto lo hace base a la señal moduladora, entonces cada vez que la amplitud de la señal moduladora pasa a los valores negativos o mejor dicho cuando la pendiente de la curva se torna negativa, la frecuencia de la señal modulada disminuye y sigue la misma lógica en viceversa y esto se ve claramente en la imagen al comparar los dos gráficos.
+
+* Gráficos Amplitud[dB] v/s Frecuencia[Hz]
+
+![](https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico%20de%20frecuencia%20de%20modulacion%20FM%20de%20cosenos.png)
+
+  * Estos gráficos representan los espectros de las señales en términos de la frecuencia y su amplitud y para esto se le aplicó la transformada de Fourier. Este gráfico sirve para mostrar como la modulación FM afecta el ancho de banda y como se distribuye la energía y en este caso se ve claramente que ambos gráficos son distintos y esto implica que hay una variación en la distribución de la energía, además generalmente la modulación FM requiere mas ancho de banda por dicha distribución.
 
 
 
