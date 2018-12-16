@@ -8,8 +8,8 @@
 
 * Gráficos Amplitud[dB] v/s Tiempo[s]
 <p float="left">
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Moduladora_handel.png" width="400" />
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Portadora_handel.png" width="400" /> 
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Moduladora_handel.png" width="350" />
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Portadora_handel.png" width="350" /> 
 
 
 
