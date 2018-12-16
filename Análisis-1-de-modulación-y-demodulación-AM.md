@@ -7,7 +7,7 @@
 * Luego realizada la lectura, y de seleccionar la opción correspondiente a la de modulación AM, resultan los siguientes gráficos.
 
 * Gráficos Amplitud[dB] v/s Tiempo[s]
-![](         Lab_Redes/Salida/_Grafico_Tiempo_Moduladora_handel.png       )
+![](Lab_Redes/Salida/_Grafico_Tiempo_Moduladora_handel.png)
 
 
 
