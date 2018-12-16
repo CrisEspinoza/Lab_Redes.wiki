@@ -30,6 +30,6 @@
 
   * Esta imagen muestra los gráficos en el mundo de las frecuencia de ambas señales, la cual muestra como se distribuye la energía, generalmente la señal portadora utiliza mas ancho de banda para poder transportar el mensaje. 
 
-A continuación se explica el procedimiento que constituye la modulación FM, esto a través de un ejemplo con un determinado audio de prueba, y explicando paso a paso con los gráficos resultantes del procedimiento.
+
 
 
