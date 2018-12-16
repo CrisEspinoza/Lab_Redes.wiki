@@ -24,8 +24,22 @@ Con los datos anteriores se realiza la modulación .
 
 Luego de terminar la modulación del coseno, podemos pasar a realizar la demodulación, con el fin de poder obtener el audio real nuevamente proveniente de las señales que están en juego. ! Increíble pero posible, se puede apreciar a continuación !
 
-### Modulación
+### Demodulación
 
+Vamos apreciar el primer grafico el cual nos va a entregar la señal demodulada, que aparecerá en las siguiente imagen:
 
+* Gráficos Amplitud[dB] v/s Frecuencia[Hz]
+
+![](https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Graficos_Tiempo_Modulacion_AM_Grafico%20de%20tiempo%20de%20Cosenos%20de%20se%C3%B1al%20demodulada.png)
+
+ * Estos graficos nos indican los siguiente, el primer grafico y el segundo fuerond escritos arriba, donde podemos observar la señal moduladora y la señal portadora. Por ultimo, tenemos que en una la tercera posición aparece el grafico de la señal demodulada, donde podemos observar que aun no se parece en su totalidad a la señak moduladora (original), pero procedemos aplicar el filtro paso bajo para poder obtener solamente la señal, ¿Y ustedes se preguntaran como sabemos esto?, bueno lo podemos observar de la siguiente formula, donde se apreciara que al momento de aplicar la demodulación, nos entrega mas que solo la demodualción, por ese motivo es que aplicamos un filtro paso bajo con el fin de solo obtener la señal, dejamos la formula a contunuación: 
+
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/6eeae3b2f66ab42453e4b995931e944a9f51acb1)
+
+ * Luego de aplicar, el filtro paso bajo y de multiplicar por 2, la señal obtenida para poder recuperar la señakl en su totalidad, obtenemos lo suiguiente que se apreciara en el gafico de acontinuaci+ón: 
+
+![](https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Frecuencia%20Demodulacion%20AMGrafico%20de%20Transformada%20de%20Cosenos%20de%20se%C3%B1al%20demodulada.png)
+
+ * 
 
 
