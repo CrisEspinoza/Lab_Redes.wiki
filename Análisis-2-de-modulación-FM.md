@@ -16,7 +16,7 @@
 
 ![](https://raw.githubusercontent.com/CrisEspinoza/Lab_Redes/feature/Advance_2/Salida/Grafico%20de%20tiempo%20de%20modulacion%20FM%20de%20audio%20ask-snr%3D5.png)
 
-  * Como se aprecia en la imagen, hay dos gráficos el primero representa la señal moduladora (audio original) en términos del tiempo y su amplitud, y el segundo gráfico representa la señal modulada con las mismas unidades. Al igual que en el caso experimental el gráfico de la señal modulada no representa nada, ya que no se logra apreciar los cambios de frecuencia.
+* Como se aprecia en la imagen, hay dos gráficos el primero representa la señal moduladora (audio original) en términos del tiempo y su amplitud, y el segundo gráfico representa la señal modulada con las mismas unidades. Al igual que en el caso experimental el gráfico de la señal modulada no representa nada, ya que no se logra apreciar los cambios de frecuencia.
 
 * Gráficos Amplitud[dB] v/s Tiempo[s]
 
@@ -28,4 +28,4 @@
 
 ![](https://raw.githubusercontent.com/CrisEspinoza/Lab_Redes/feature/Advance_2/Salida/Grafico%20de%20frecuencia%20de%20modulacion%20FM%20de%20audio%20ask-snr%3D5.png)
 
-  * Esta imagen muestra los gráficos en el mundo de las frecuencia de ambas señales, la cual muestra como se distribuye la energía implicando que se utilice mas banda ancha para poder transportar el mensaje. 
+  * Esta imagen muestra los gráficos en el mundo de las frecuencia de ambas señales, la cual muestra como se distribuye la energía, generalmente la señal portadora utiliza mas ancho de banda para poder transportar el mensaje. 
