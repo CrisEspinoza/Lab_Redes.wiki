@@ -32,14 +32,16 @@ Vamos apreciar el primer grafico el cual nos va a entregar la señal demodulada,
 
 ![](https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Graficos_Tiempo_Modulacion_AM_Grafico%20de%20tiempo%20de%20Cosenos%20de%20se%C3%B1al%20demodulada.png)
 
- * Estos graficos nos indican los siguiente, el primer grafico y el segundo fuerond escritos arriba, donde podemos observar la señal moduladora y la señal portadora. Por ultimo, tenemos que en una la tercera posición aparece el grafico de la señal demodulada, donde podemos observar que aun no se parece en su totalidad a la señak moduladora (original), pero procedemos aplicar el filtro paso bajo para poder obtener solamente la señal, ¿Y ustedes se preguntaran como sabemos esto?, bueno lo podemos observar de la siguiente formula, donde se apreciara que al momento de aplicar la demodulación, nos entrega mas que solo la demodualción, por ese motivo es que aplicamos un filtro paso bajo con el fin de solo obtener la señal, dejamos la formula a contunuación: 
+ * Estos gráficos nos indican los siguiente, el primer grafico y el segundo fueron descritos arriba, donde podemos observar la señal moduladora y la señal portadora. Por ultimo, tenemos que en una la tercera posición aparece el grafico de la señal demodulada, donde podemos observar que aun no se parece en su totalidad a la señal moduladora (original), pero procedemos aplicar el filtro paso bajo para poder obtener solamente la señal, ¿Y ustedes se preguntaran como sabemos esto?, bueno lo podemos observar de la siguiente formula, donde se apreciara que al momento de aplicar la demodulación, nos entrega mas que solo la demodulación, por ese motivo es que aplicamos un filtro paso bajo con el fin de solo obtener la señal, dejamos la formula a continuación: 
 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/6eeae3b2f66ab42453e4b995931e944a9f51acb1)
 
- * Luego de aplicar, el filtro paso bajo y de multiplicar por 2, la señal obtenida para poder recuperar la señakl en su totalidad, obtenemos lo suiguiente que se apreciara en el gafico de acontinuaci+ón: 
+ * Luego de aplicar, el filtro paso bajo y de multiplicar por 2, la señal obtenida para poder recuperar la señal en su totalidad, obtenemos lo siguiente que se apreciara en el grafico de continuaciónón: 
 
 ![](https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Frecuencia%20Demodulacion%20AMGrafico%20de%20Transformada%20de%20Cosenos%20de%20se%C3%B1al%20demodulada.png)
 
- * 
+ * Donde podemos apreciar en una primera instancia la señal moduladora (audio original), luego en el grafico siguiente apreciamos la trasformada de fourier de la señal demodulada que nos entrega, donde podemos apreciar que ademas de la señal nos entrega mas información, debido a eso aplicamos un filtro paso bajo, para poder obtener solamente la señal original que en este caso en un cose, donde en el grafico que sigue a continuación podemos apreciar que solamente nos entrega la señal original, que queda claramente evidenciado en el grafico debido a que la transformada de fourier del coseno es conocida y coincide con la que nos entrega el tercer grafico. Por ultimo, tenemos que aplicamos la anti transformada de fourier para poder obtener el audio original y procedemos a graficar en el tiempo, donde podemos apreciar claramente que coincide en su totalidad con la imagen que aparece en la primera posición en el grafico.
+
+* Luego de apreciar todo el calculo, podemos decir que la implementación de cada uno de los métodos esta bien implementada y por ende, podemos pasar aplicar cada una de las funciones a audios originales.
 
 
