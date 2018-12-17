@@ -23,7 +23,7 @@ Al realizar la modulación correspondiente con estas dos señales, el grafico de
 <p align="center">
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Modulada_handel.png" width="400" align="middle"/>
 
-Como se puede observar a simple vista, pareciera que la señal modulada es exactamente igual, o al menos casi idéntica que la señal moduladora, sin embargo existe una variación, para verificar esto realizamos un zoom sobre las la señal moduladora y modulada, esto es lo que se obtiene:
+Como se puede observar a simple vista, pareciera que la señal modulada es exactamente igual, o al menos casi idéntica que la señal moduladora, sin embargo existe una variación, para verificar esto realizamos un zoom sobre las la señal moduladora y modulada, obteniendo solo un extracto de ellas entre los 0 y 0.05 segundos para analizarlas con mejor detalle, esto es lo que se obtiene:
 
 <p float="left">
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Moduladora_0.05.png" width="350" />
@@ -54,4 +54,4 @@ Recien realizada la modulación del audio, es posible proceder con su demodulaci
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Modulada_0.05.png" width="350" />
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Portadora_0.010.png" width="316" /> 
 
-Donde el primer gráfico corresponde a la señal modulada anteriormente, y el segundo corresponde a la señal portadora en el tiempo anterior con un zoom aplicado, donde se verifica que corresponde a la señal coseno. Dadas estas dos señales, y de acuerdo a la formula de demodulación especificada en secciones anteriores, la señal resultante de la demudulacion de estas corresponde a la señal del audio original
+Donde el primer gráfico corresponde a la señal modulada anteriormente, y el segundo corresponde a la señal portadora en el tiempo anterior con un zoom aplicado, donde se verifica que corresponde a la señal coseno. Dadas estas dos señales, y de acuerdo a la formula de demodulación especificada en secciones anteriores, a la señal modulada se le debe multiplicar la señal portadora, resultando algo similar a la señal de audio original. 
