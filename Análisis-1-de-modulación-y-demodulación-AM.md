@@ -1,7 +1,10 @@
 Para este primer análisis utilizaremos los siguientes parametros:
 
 * Nombre Audio (Señal Moduladora): handel
-<audio src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Audios/handel.wav" controls preload></audio>
+<audio controls>
+  <source src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Audios/handel.wav" type="audio/wav">
+Your browser does not support the audio element.
+</audio>
 
 * Señal portadora: Coseno
 
