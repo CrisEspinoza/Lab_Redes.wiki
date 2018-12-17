@@ -11,7 +11,7 @@
 
  * Luego debemos colocar la opción a elegir, les daremos el flujo común con el cual se utilizará el programa, en una primera instancia debemos escoger la instrucción número 1, donde colocaremos el nombre del archivo y se apreciara de la siguiente manera:
 
-    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/InstruccionesDeUso/imagen2.png]]
+   [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/InstruccionesDeUso/PARTE%202/imagen2.png]]
 
  * A continuación procedemos a escoger la instruccion numero 2 donde nos surgirá la siguiente ventana: 
 
