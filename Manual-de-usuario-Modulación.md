@@ -29,11 +29,11 @@
 
  * A continuación procedemos a escoger la instruccion numero 2 donde nos surgirá la siguiente ventana: 
 
-    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/InstruccionesDeUso/imagen7.png]]
+   [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/InstruccionesDeUso/PARTE%202/imagen7.png]]
 
- * Al terminar de mostrar y generar cada uno de los gráficos tenemos que nos muestra la siguiente ventana el programa, la cual la apreciamos en la imagen que se ve a continuación 
+ * Donde tendremos libertad de escoger cualquier de las modulaciones implementadas para poder ser aplicadas, dentro de ellas tenemos la modulación AM y FM y por otro lado, tenemos la demodulación AM, que se puede apreciar en la siguiente imagen: 
 
-    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/InstruccionesDeUso/imagen5.png]]
+   [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/InstruccionesDeUso/PARTE%202/imagen8.png]]
 
  * Una de las opciones extra que tiene el programa es dar a conocer los creadores del programa, donde tendremos que presionar la opcion numero 3, y nos mostrara los nombres y institucion donde se realizo dicho trabajo, apreciando de la siguiente manera: 
 
