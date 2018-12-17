@@ -1,30 +1,34 @@
-* Nombre Audio (Señal Moduladora): handel (hallelujah)
+* Señal portadora: Coseno | Frecuencia: 100 Hertz
 
-* Señal portadora: Coseno
+* Filtro paso bajo = 10000 Hetz
 
-* Formula modulación: 
+* Orden del polinomio = 8
 
-  ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/d91c1e793095f3daf72a81745b87fb35211cae21)
+* Valor del K = 100
+
+* Frecuencia de muestreo = 18 * fc , donde fc = 100 Hertz
 
 ### Modulación
+
 Con los datos anteriores se realiza la modulación .
 
 * Gráficos Amplitud[dB] v/s Tiempo[s]
 
-![](https://raw.githubusercontent.com/CrisEspinoza/Lab_Redes/feature/Advance_2/Salida/Grafico%20de%20tiempo%20de%20modulacion%20FM%20de%20audio%20handel.png)
+![](https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico%20de%20tiempo%20de%20modulacion%20FM%20de%20cosenos.png)
 
-  * Como se aprecia en la imagen, hay dos gráficos el primero representa la señal moduladora (audio original) en términos del tiempo y su amplitud, y el segundo gráfico representa la señal modulada con las mismas unidades. En primera instancia no se logra diferenciar nada en el gráfico de la señal modulada, solo se aprecia un rectángulo azul, esto se debe principalmente a que la señal esta a altas frecuencias y cada onda con la misma amplitud, por eso da la sensación de que no hay variación.
+  * Estos gráficos representa el primero se encuentra graficando el coseno con un frecuencia de 7 Hertz, el grafico que sigue es la modulación FM, que se produce al aplicarla la formula que se deja a continuación: 
 
-* Gráficos Amplitud[dB] v/s Tiempo[s]
+ ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/d91c1e793095f3daf72a81745b87fb35211cae21)
 
-![](https://raw.githubusercontent.com/CrisEspinoza/Lab_Redes/feature/Advance_2/Salida/Grafico%20de%20tiempo%20de%20modulacion%20FM%20de%20audio%20handel%20extracto.png)
-
-  * Estos gráficos representan los mismos datos que los anteriores solo que en esta oportunidad se tomo una muestra pequeña para que se pueda apreciar de mejor forma como funciona la modulación FM. Como se aprecia en la imagen la señal modulada solo varia la frecuencia y esto lo hace base a la señal moduladora, entonces cada vez que la amplitud de la señal moduladora pasa a los valores negativos o mejor dicho cuando la pendiente de la curva se torna negativa, la frecuencia de la señal modulada disminuye y sigue la misma lógica en viceversa y esto se ve claramente en la imagen al comparar los dos gráficos.
+ * Donde podemos observar que se procede a calcular la señal modulada con una modulación FM (Aplicando las condiciones que se dejan claras al comienzo de la descripción de la pagina). Donde podemos observar con claridad que la modulación FM, se cumple debido que en frecuencias altas su periodo aumenta, y en las frecuencias bajas el periodo disminuye.
 
 * Gráficos Amplitud[dB] v/s Frecuencia[Hz]
 
-![](https://raw.githubusercontent.com/CrisEspinoza/Lab_Redes/feature/Advance_2/Salida/Grafico%20de%20frecuencia%20de%20modulacion%20FM%20de%20audio%20handel.png)
+![](https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico%20de%20frecuencia%20de%20modulacion%20FM%20de%20cosenos.png)
 
-  * Estos gráficos representan los espectros de las señales en términos de la frecuencia y su amplitud y para esto se le aplicó la transformada de Fourier. Este gráfico sirve para mostrar como la modulación FM afecta el ancho de banda y como se distribuye la energía y en este caso se ve claramente que ambos gráficos son distintos y esto implica que hay una variación en la distribución de la energía, además generalmente la modulación FM requiere mas ancho de banda por dicha distribución.
+  * Estos gráficos representan cada una de las señales descritas anteriormente pero en cuanto a su frecuencia, donde en primera instancia podemos apreciar la transformada de fourier del coseno de frecuencia 7 Hertz. Por ultimo, tenemos como se aprecia la transformada de fourier de la señal modulada, donde podemos apreciar que se replica la transformada de fourier de la señal a trasmitir en cada posición de la señal modulada, donde podemos afirmar que la función esta bien implementada, debido a que se puede apreciar de forma clara como se cumplen las condiciones vistas en clases. 
+
+ * Luego de apreciar todo el calculo, podemos decir que la implementación de cada uno de los métodos esta bien implementada y por ende, podemos pasar aplicar cada una de las funciones a audios originales.
+
 
 
