@@ -28,7 +28,7 @@
 
 ![](https://raw.githubusercontent.com/CrisEspinoza/Lab_Redes/feature/Advance_2/Salida/Grafico%20de%20frecuencia%20de%20modulacion%20FM%20de%20audio%20ask-snr%3D5.png)
 
-  * Esta imagen muestra los gráficos en el mundo de las frecuencia de ambas señales, la cual muestra como se distribuye la energía, generalmente la señal portadora utiliza mas ancho de banda para poder transportar el mensaje. 
+  * Esta imagen muestra los gráficos en el mundo de las frecuencia de ambas señales, la cual muestra como se distribuye la energía, y en este caso la señal portadora utiliza mas ancho de banda para el transporte del mensaje. 
 
 
 
