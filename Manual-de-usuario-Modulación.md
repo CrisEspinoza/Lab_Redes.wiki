@@ -37,8 +37,7 @@
 
  * Una de las opciones extra que tiene el programa es dar a conocer los creadores del programa, donde tendremos que presionar la opcion numero 7 que se encuentra en el menu principal de la aplicación, y nos mostrara los nombres y institucion donde se realizo dicho trabajo, apreciando de la siguiente manera: 
  
-   [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/InstruccionesDeUso/PARTE%202/imagen10.png
-]]
+   [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/InstruccionesDeUso/PARTE%202/imagena.png]]
 
  * Por último el programa tiene la opción número 8 que se encuentra en el menu principal de la aplicación, la cual podemos presionar en cualquier momento para poder finalizar el programa, ya se para poder terminar el programa o para poder empezar el análisis con otro archivo, donde se puede apreciar de mejor manera en la imagen que se deja a continuación.
 
