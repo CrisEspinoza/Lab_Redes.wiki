@@ -20,10 +20,12 @@ Con los datos anteriores se realiza la modulación .
 
  ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/d91c1e793095f3daf72a81745b87fb35211cae21)
 
- * Donde podemos observar que se procede a calcular la señal modulada con una modualción FM (Aplicando las condiciones que se dejan claras al comienzo de la descripción de la pagina). Donde podemos observar con claridad que la modulacion FM, se cumple debido que en frecuencias altas su periodo aumenta, y en las frecuencias bajas el periodo dismunuye.
+ * Donde podemos observar que se procede a calcular la señal modulada con una modulación FM (Aplicando las condiciones que se dejan claras al comienzo de la descripción de la pagina). Donde podemos observar con claridad que la modulación FM, se cumple debido que en frecuencias altas su periodo aumenta, y en las frecuencias bajas el periodo disminuye.
 
 * Gráficos Amplitud[dB] v/s Frecuencia[Hz]
 
 ![](https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico%20de%20frecuencia%20de%20modulacion%20FM%20de%20cosenos.png)
 
-  * Estos gráficos representan cada una de las señales descritas anteriormente pero en cuanto a su frecuencia, donde en primera instacia podemos apreciar la transformada de fourier del coseno de frecuencia 7 Hertz , a continuación tenemos la transformada de fourier del coseno que esta en una frecuencia de 100 Hertz. Por ultimo, tenemos como se aprecia la transformada de fourier de la señal modulada, donde podemos apreciar que se replica la transformada de fourier de la señal a trasmitir en cada posición de la señal portadora, donde podemos afirmar que la función esta bien implementada, debido a que se puede apreciar de forma clara como se cumplen las condiciones vistas en clases. 
+  * Estos gráficos representan cada una de las señales descritas anteriormente pero en cuanto a su frecuencia, donde en primera instancia podemos apreciar la transformada de fourier del coseno de frecuencia 7 Hertz. Por ultimo, tenemos como se aprecia la transformada de fourier de la señal modulada, donde podemos apreciar que se replica la transformada de fourier de la señal a trasmitir en cada posición de la señal modulada, donde podemos afirmar que la función esta bien implementada, debido a que se puede apreciar de forma clara como se cumplen las condiciones vistas en clases. 
+
+ * Luego de apreciar todo el calculo, podemos decir que la implementación de cada uno de los métodos esta bien implementada y por ende, podemos pasar aplicar cada una de las funciones a audios originales.
