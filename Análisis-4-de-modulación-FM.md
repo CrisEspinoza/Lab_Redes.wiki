@@ -8,7 +8,7 @@
 
 * Primero se procede a leer el archivo de audio.
 
-* Luego se aplica la modulación FM utilizando como parámetros una frecuencia igual a la de la portadora y un k igual a 2, este valor se calculó en base a prueba y error.
+* Luego se aplica la modulación FM utilizando como parámetros una frecuencia el doble de la portadora y un k igual a 2, este valor se calculó en base a prueba y error.
 
 ### Modulación
 Con los datos anteriores se realiza la modulación y se obtienen los siguientes gráficos:
