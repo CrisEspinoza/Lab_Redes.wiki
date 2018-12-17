@@ -72,3 +72,14 @@ Nuevamente el gráfico de la derecha corresponde al espectro de frecuencias de l
 
 Finalmente aplicando la transformada de fourier inversa, para verificar las señales anteriores en el tiempo, esto es lo que se obtiene:
 
+<p align="center">
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_TIempo_Demodulada_TF_Inversa.png" width="350" />
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Tiempo_Moduladora.png" width="350" />
+
+Donde a simple vista pareciese al igual que en el caso de las frecuencias, ambas señales son idénticas, sin embargo para asegurarnos de aquello realizaremos un zoom para el segmento de tiempo comprendido entre los 0 y 0.05 segundos y verificaremos que ambas señales son iguales:
+
+<p align="center">
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Tiempo_Demodulada_TF_Inversa_0.05.png" width="350" />
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Tiempo_Moduladora_0.05.png" width="350" />
+
+Ahora si con toda seguridad es posible decir que la demodulación esta completa, y se logra obtener el audio original a partir de la señal ya modulada, y la misma señal portadora utilizada en la modulación anterior
