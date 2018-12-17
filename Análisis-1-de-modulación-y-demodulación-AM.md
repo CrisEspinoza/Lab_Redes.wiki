@@ -46,4 +46,11 @@ A simple vista es posible apreciar que pareciera como si el espectro de la seña
 
 ### Demodulación
 
-Recien realizada la modulacion del audio, es posible proceder con su demodulacion, los resultados obtenidos son los siguientes
+Recien realizada la modulación del audio, es posible proceder con su demodulacion respectiva, la cual busca obtener la **Señal Original** moduladora, a partir de la señal anteriormente modulada, y la señal portadora, con lo que se tienen los siguiente graficos: 
+
+* Gráficos Amplitud[dB] v/s Tiempo[s] 
+
+<p float="left">
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Portadora_handel.png" width="350" />
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Modulada_handel.png" width="350" /> 
+
