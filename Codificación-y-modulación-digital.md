@@ -17,8 +17,10 @@
 
     * [Análisis 1 - AM](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-1-de-modulaci%C3%B3n-y-demodulaci%C3%B3n-AM)
     * [Análisis 2 - AM](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-2-de-modulaci%C3%B3n-y-demodulaci%C3%B3n-AM)
-    * [Análisis FM](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-3-de-modulaci%C3%B3n-FM)
-
+    * [Análisis 1 - FM](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-3-de-modulaci%C3%B3n-FM)
+    *
+    * [Análisis 2 - FM](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-4-de-modulaci%C3%B3n-FM)
+ 
 ## Conclusiones
 
 Concluyendo el trabajo finalizado tenemos que en base a los objetivos planteados al inicio del proyecto terminamos las tareas propuestas en su totalidad. 
