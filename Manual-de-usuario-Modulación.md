@@ -13,11 +13,15 @@
 
    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/InstruccionesDeUso/PARTE%202/imagen2.png]]
 
- * Luego debemos colocar la opción numero dos, con el fin de que se realice todo el procedimiento correspondiente a la parte numero 1 del laboratorio, luego tenemos que presionar la opcion numero 3 para poder volver al menu anterior y proceder a la parte numero dos del laboratorio:
+ * Luego debemos colocar la opción numero dos, con el fin de que se realice todo el procedimiento correspondiente a la parte numero 1 del laboratorio, que se puede apreciar en las siguientes imagenes el procedimiento que debemos completar: 
 
    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/InstruccionesDeUso/PARTE%202/imagen3.png]]
 
+ * Luego, ingresamos el filtro paso bajo que ocuparemos y el valor del polinomio que deseamos, donde se puede apreciar en las siguientes imagenes: 
+
    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/InstruccionesDeUso/PARTE%202/imagen4.png]]
+
+   [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/InstruccionesDeUso/PARTE%202/imagen5.png]]
 
  * A continuación procedemos a escoger la instruccion numero 2 donde nos surgirá la siguiente ventana: 
 
