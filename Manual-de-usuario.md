@@ -1,13 +1,13 @@
 ## ¡Intrucciones de uso!
 
- * Primer paso que debe cumplir para poder ocupar el programa debe ser tener instalado todo el ambiente de trabajo que describe paso a paso en la siguiente sección.
+ * Primero paso que debe cumplir para poder ocupar el programa debe ser tener instalado todo el ambiente de trabajo que describe paso a paso en la siguiente sección.
    * [Ambiente de trabajo](https://github.com/CrisEspinoza/Lab_Redes/wiki/Ambiente-de-trabajo)
  
  * En caso exitoso y tengamos todo respecto a los requisitos implantados anteriormente seguimos con la utilización del programa.
 
  * Primer paso tenemos que realizar la ejecución del programa, tenemos que ir al directorio donde lo tenemos localizado y abrir una consola. Donde tenemos que colocar el siguiente comando: 
 
-    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/InstruccionesDeUso/imagen1.png]]
+   [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/InstruccionesDeUso/PARTE%202/imagen1.png]]
 
  * Luego debemos colocar la opción a elegir, les daremos el flujo común con el cual se utilizará el programa, en una primera instancia debemos escoger la instrucción número 1, donde colocaremos el nombre del archivo y se apreciara de la siguiente manera:
 
@@ -31,11 +31,6 @@
 
 * Por último el programa tiene la opción número 4, la cual podemos presionar en cualquier momento para poder finalizar el programa, ya se para poder terminar el programa o para poder empezar el análisis con otro archivo, donde se puede apreciar de mejor manera en la imagen que se deja a continuación.
 
-    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/InstruccionesDeUso/imagen7.png]]
+    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/InstruccionesDeUso/PARTE%202/imagen9.png]]
 
 * Luego si queremos revisar las imagenes generadas, tenemos que dirigirnos a la carpeta de Salida donde encontremos todas las imagenes de los graficos que se genero al analizar el audio ingresado, el formato de salida de las imagenes en .png y se puede apreciar en la images de acontinuación como se muestran al usuario.
-
- * Primero paso que debe cumplir para poder ocupar el programa debe ser tener instalado todo el ambiente de trabajo que describe paso a paso en la siguiente sección.
-   * [Ambiente de trabajo](https://github.com/CrisEspinoza/Lab_Redes/wiki/Ambiente-de-trabajo)
- 
- * En caso exitoso y tengamos todo respecto a los requisitos implantados anteriormente seguimos con la utilización del programa.
