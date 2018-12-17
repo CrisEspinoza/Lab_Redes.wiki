@@ -37,4 +37,9 @@ Donde es posible evidenciar con mejor detalle que existe una diferencia en la am
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Frecuencia_Moduladora_50hz.png" width="350" />
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Frecuencia_Portadora_50hz.png" width="350" /> 
 
+Los gráficos anteriores corresponden a los espectros de frecuencia para las señales moduladora y portadora, de las cuales es posible comparar el ancho de banda que utiliza, debido a que primera es la que lleva el mensaje su ancho de tiene un mayor rango que la de la señal portadora. Con respecto al espectro de la señal portadora, es posible apreciar que la transformada de la señal coseno corresponde a un impulso en el dominio de las frecuencias. Al realizar la modulación AM, gráficamente se esperaría un desplazamiento del espectro de la señal moduladora hacia la frecuencias de la señal portadora, pues así es como funciona este tipo de modulación, esto se verifica en el siguiente gráfico correspondiente al espectro de la señal modulada:
+
+<p align="center">
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Frecuencia_Modulada_50hz.png" width="350" />
+
 
