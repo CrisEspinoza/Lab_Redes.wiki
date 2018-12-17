@@ -31,7 +31,7 @@ Como se puede observar a simple vista, pareciera que la señal modulada es exact
 
 Donde es posible evidenciar con mejor detalle que existe una diferencia en la amplitud para cada segundo entre la señal moduladora y la modulada, en concreto, la señal moduladora cambia la amplitud de la señal portadora de acuerdo a su propia amplitud en el tiempo. 
 
-
+* Gráficos Amplitud[dB] v/s Frecuencia[Hz]
 
 
 
