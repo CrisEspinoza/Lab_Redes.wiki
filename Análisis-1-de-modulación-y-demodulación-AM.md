@@ -33,6 +33,8 @@ Donde es posible evidenciar con mejor detalle que existe una diferencia en la am
 
 * Gráficos Amplitud[dB] v/s Frecuencia[Hz]
 
-
+<p float="left">
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Moduladora_handel.png" width="350" />
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Portadora_handel.png" width="350" /> 
 
 
