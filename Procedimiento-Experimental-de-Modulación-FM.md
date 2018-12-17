@@ -1,6 +1,6 @@
 * Señal portadora: Coseno | Frecuencia: 100 Hertz
 
-* Filtro paso bajo = 10000 Hetz
+* Filtro paso bajo = 10000 Hertz
 
 * Orden del polinomio = 8
 
@@ -10,19 +10,19 @@
 
 ### Modulación
 
-Con los datos anteriores se realiza la modulación .
+Con los datos anteriores se realiza la modulación y se obtienen los siguientes gráficos:
 
-* Gráficos Amplitud[dB] v/s Tiempo[s]
+#### Gráficos Amplitud[dB] v/s Tiempo[s]
 
 ![](https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico%20de%20tiempo%20de%20modulacion%20FM%20de%20cosenos.png)
 
-  * Estos gráficos representa el primero se encuentra graficando el coseno con un frecuencia de 7 Hertz, el grafico que sigue es la modulación FM, que se produce al aplicarla la formula que se deja a continuación: 
+  * Estos gráficos representa el primero se encuentra graficando el coseno con un frecuencia de 7 Hertz, el gráfico que sigue es la modulación FM, que se produce al aplicarla la formula que se deja a continuación: 
 
- ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/d91c1e793095f3daf72a81745b87fb35211cae21)
+     ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/d91c1e793095f3daf72a81745b87fb35211cae21)
 
  * Donde podemos observar que se procede a calcular la señal modulada con una modulación FM (Aplicando las condiciones que se dejan claras al comienzo de la descripción de la pagina). Donde podemos observar con claridad que la modulación FM, se cumple debido que en frecuencias altas su periodo aumenta, y en las frecuencias bajas el periodo disminuye.
 
-* Gráficos Amplitud[dB] v/s Frecuencia[Hz]
+#### Gráficos Amplitud[dB] v/s Frecuencia[Hz]
 
 ![](https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico%20de%20frecuencia%20de%20modulacion%20FM%20de%20cosenos.png)
 
