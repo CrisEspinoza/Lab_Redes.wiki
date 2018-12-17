@@ -8,7 +8,7 @@
 
 * Primero se procede a leer el archivo de audio.
 
-* Luego se aplica la modulación FM utilizando como parámetros una frecuencia igual a la de la portadora y un k igual a 2, este valor se calculó en base a prueba y error.
+* Luego se aplica la modulación FM utilizando como parámetros una frecuencia el doble de la portadora y un k igual a 2, este valor se calculó en base a prueba y error.
 
 ### Modulación
 
@@ -28,7 +28,7 @@ Con los parámetros anteriores definidos se obtienen los siguientes gráficos:
 
 #### Gráficos Amplitud[dB] v/s Frecuencia[Hz]
 
-![](https://raw.githubusercontent.com/CrisEspinoza/Lab_Redes/feature/Advance_2/Salida/Grafico%20de%20frecuencia%20de%20modulacion%20FM%20de%20audio%20ask-snr%3D5.png)
+![](https://github.com/luisfeA/prueba/blob/master/Grafico%20de%20frecuencia%20de%20modulacion%20FM%20de%20audio%20ask-snr%3D5.png)
 
   * Esta imagen muestra los gráficos en el mundo de las frecuencia de ambas señales, la cual muestra como se distribuye la energía, y en este caso la señal modulada tiene una mayor distribución de la energía por lo cual utiliza mas ancho de banda para el transporte del mensaje.
 
