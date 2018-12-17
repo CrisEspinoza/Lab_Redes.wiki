@@ -54,4 +54,6 @@ Recien realizada la modulación del audio, es posible proceder con su demodulaci
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Modulada_0.05.png" width="350" />
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Portadora_0.010.png" width="316" /> 
 
-Donde el primer gráfico corresponde a la señal modulada anteriormente, y el segundo corresponde a la señal portadora en el tiempo anterior con un zoom aplicado, donde se verifica que corresponde a la señal coseno. Dadas estas dos señales, y de acuerdo a la formula de demodulación especificada en secciones anteriores, a la señal modulada se le debe multiplicar la señal portadora, resultando algo similar a la señal de audio original. 
+Donde el primer gráfico corresponde a la señal modulada anteriormente, y el segundo corresponde a la señal portadora en el tiempo anterior con un zoom aplicado, donde se verifica que corresponde a la señal coseno. Dadas estas dos señales, y de acuerdo a la formula de demodulación especificada en secciones anteriores, corresponde a la multiplicación de la señal ya modulada con misma señal portadora utilizada en la modulación, todo esto en el dominio del tiempo, resultando algo similar a la señal de audio original.
+
+* Gráficos Amplitud[dB] v/s Frecuencia[Hz]
