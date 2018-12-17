@@ -1,3 +1,5 @@
+Para este primer análisis utilizaremos los siguientes parametros:
+
 * Nombre Audio (Señal Moduladora): handel
 
 * Señal portadora: Coseno
@@ -14,7 +16,16 @@ Luego realizada la lectura, y de seleccionar la opción correspondiente a la de 
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Moduladora_handel.png" width="350" />
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Portadora_handel.png" width="350" /> 
 
-Los graficos anteriores corresponden a la **Señal Moduladora** y a la **Señal Portadora** en el tiempo. 
+Los gráficos anteriores corresponden a la **Señal Moduladora** y a la **Señal Portadora** respectivamente, en este caso, la primera es la señal de entrada "handel" para un determinado rango de tiempo y su correspondiente amplitud para cada segundo. La segunda es la señal sinusoidal que en este caso es un coseno, la cual a simple vista pareciera ser que no es mas que un rectángulo pintado completamente, esto se debe a que la frecuencia a la cual oscila este coseno es mucho mas alta que la de la señal moduladora que transmite el mensaje.
+
+Al realizar la modulación correspondiente con estas dos señales, el grafico del tiempo de la señal modulada resultante es la siguiente:
+
+<p float="left">
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Modulada_handel.png" width="500" align="middle"/>
+
+
+
+
 
 
 
