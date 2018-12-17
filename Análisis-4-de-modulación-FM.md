@@ -16,7 +16,11 @@ Con los datos anteriores se realiza la modulación .
 
 ![](https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico%20de%20tiempo%20de%20modulacion%20FM%20de%20cosenos.png)
 
-  * Estos gráficos representa cada uno de los cosenos con los cuales se esta trabajando en relación al tiempo, en primera instancia se puede apreciar el coseno que contiene una frecuencia de 7 Hertz, debajo de él, podemos encontrar el coseno que contiene una frecuencia de 100 Hertz. Por ultimo tenemos, el grafico que representa la señal modulada, donde se puede apreciar que la señal portadora se adecua a la forma de la señal moduladora, esto nos entrega nuestra nueva señal modulada. Cambien, podemos apreciar que nuestra función esta con una implementación perfecta, debido a que se puede apreciar de forma clara como se produce el efecto de la modulación AM, que es adecuarse a la amplitud de la señal que estamos transmitiendo.
+  * Estos gráficos representa el primero se encuentra graficando el coseno con un frecuencia de 7 Hertz, el grafico que sigue es la modulación FM, que se produce al aplicarla la formula que se deja a continuación: 
+
+ ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/d91c1e793095f3daf72a81745b87fb35211cae21)
+
+ * Donde podemos observar que se procede a calcular la señal modulada con una modualción FM (Aplicando las condiciones que se dejan claras al comienzo de la descripción de la pagina). Donde podemos observar con claridad que la modulacion FM, se cumple debido que en frecuencias altas su periodo aumenta, y en las frecuencias bajas el periodo dismunuye.
 
 * Gráficos Amplitud[dB] v/s Frecuencia[Hz]
 
