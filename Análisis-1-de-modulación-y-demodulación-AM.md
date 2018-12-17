@@ -26,8 +26,8 @@ Al realizar la modulación correspondiente con estas dos señales, el grafico de
 Como se puede observar a simple vista, pareciera que la señal modulada es exactamente igual, o al menos casi idéntica que la señal moduladora, sin embargo existe una variación, para verificar esto realizamos un zoom sobre las la señal modulador y modulada, esto es lo que se obtiene:
 
 <p float="left">
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Moduladora_0.25.png" width="350" />
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Modulada_0.25.png" width="350" /> 
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Moduladora_0.05.png" width="350" />
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Modulada_0.05.png" width="350" /> 
 
 
 
