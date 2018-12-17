@@ -51,6 +51,6 @@ Recien realizada la modulación del audio, es posible proceder con su demodulaci
 * Gráficos Amplitud[dB] v/s Tiempo[s] 
 
 <p float="left">
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Portadora_handel.png" width="350" />
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Modulada_handel.png" width="350" /> 
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Modulada_0.05.png" width="350" />
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Portadora_0.010.png" width="350" /> 
 
