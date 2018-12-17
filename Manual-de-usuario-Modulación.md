@@ -23,6 +23,10 @@
 
    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/InstruccionesDeUso/PARTE%202/imagen5.png]]
 
+ * Luego procedemos a ingresar la opcion numero 3 para poder volver al menu anterior y seguir con el desarrollo del laboratorio que corresponde a la parte numero dos:
+
+   [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/InstruccionesDeUso/PARTE%202/imagen6.png]]
+
  * A continuación procedemos a escoger la instruccion numero 2 donde nos surgirá la siguiente ventana: 
 
     [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/InstruccionesDeUso/imagen3.png]]
