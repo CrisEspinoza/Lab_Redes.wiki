@@ -29,6 +29,8 @@ Como se puede observar a simple vista, pareciera que la señal modulada es exact
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Moduladora_0.05.png" width="350" />
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Modulada_0.05.png" width="350" /> 
 
+Donde es posible evidenciar con mejor detalle que existe una diferencia en la amplitud para cada segundo entre la señal moduladora y la modulada, en concreto, la señal moduladora cambia la amplitud de la señal portadora de acuerdo a su propia amplitud en el tiempo. 
+
 
 
 
