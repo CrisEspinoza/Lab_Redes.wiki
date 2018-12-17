@@ -23,7 +23,7 @@ Al realizar la modulación correspondiente con estas dos señales, el grafico de
 <p align="center">
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Modulada_handel.png" width="400" align="middle"/>
 
-Como se puede observar a simple vista, pareciera que la señal modulada es exactamente igual, o al menos casi idéntica que la señal moduladora, sin embargo existe una variación, para verificar esto realizamos un zoom sobre las la señal modulador y modulada, esto es lo que se obtiene:
+Como se puede observar a simple vista, pareciera que la señal modulada es exactamente igual, o al menos casi idéntica que la señal moduladora, sin embargo existe una variación, para verificar esto realizamos un zoom sobre las la señal moduladora y modulada, esto es lo que se obtiene:
 
 <p float="left">
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Moduladora_0.05.png" width="350" />
