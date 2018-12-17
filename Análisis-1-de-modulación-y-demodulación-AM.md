@@ -52,5 +52,5 @@ Recien realizada la modulación del audio, es posible proceder con su demodulaci
 
 <p float="left">
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Modulada_0.05.png" width="350" />
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Portadora_0.010.png" width="300" /> 
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Portadora_0.010.png" width="316" /> 
 
