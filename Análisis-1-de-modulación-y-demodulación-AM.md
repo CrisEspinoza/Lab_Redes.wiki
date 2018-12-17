@@ -20,7 +20,7 @@ Los gráficos anteriores corresponden a la **Señal Moduladora** y a la **Señal
 
 Al realizar la modulación correspondiente con estas dos señales, el grafico del tiempo de la señal modulada resultante es la siguiente:
 
-<p float="left">
+<p align="center">
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Modulada_handel.png" width="500" align="middle"/>
 
 
