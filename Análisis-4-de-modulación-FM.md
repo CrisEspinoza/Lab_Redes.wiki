@@ -27,7 +27,7 @@ Con los datos anteriores se realiza la modulación y se obtienen los siguientes 
 
 #### Gráficos Amplitud[dB] v/s Frecuencia[Hz]
 
-![](https://raw.githubusercontent.com/CrisEspinoza/Lab_Redes/feature/Advance_2/Salida/Grafico%20de%20frecuencia%20de%20modulacion%20FM%20de%20audio%20handel.png)
+![](https://github.com/luisfeA/prueba/blob/master/Grafico%20de%20frecuencia%20de%20modulacion%20FM%20de%20audio%20handel.png)
 
   * Estos gráficos representan los espectros de las señales en términos de la frecuencia y su amplitud y para esto se le aplicó la transformada de Fourier. Este gráfico sirve para mostrar como la modulación FM afecta el ancho de banda y como se distribuye la energía y en este caso se ve claramente que ambos gráficos son distintos y esto implica que hay una variación en la distribución de la energía, además generalmente la modulación FM requiere mas ancho de banda por dicha distribución.
 
