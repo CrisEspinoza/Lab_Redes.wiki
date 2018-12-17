@@ -42,4 +42,8 @@ Los gráficos anteriores corresponden a los espectros de frecuencia para las se�
 <p align="center">
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Frecuencia_Modulada_50hz.png" width="350" />
 
-A simple vista es posible apreciar que pareciera como si el espectro de la señal moduladora se desplazara hacia las frecuencias de la señal portadora, efectivamente se produce una **convolucion** entre ambas funciones.
+A simple vista es posible apreciar que pareciera como si el espectro de la señal moduladora se desplazara hacia las frecuencias de la señal portadora, efectivamente se produce una **convolución** entre ambas funciones.
+
+### Demodulación
+
+Recien realizada la modulacion del audio, es posible proceder con su demodulacion, los resultados obtenidos son los siguientes
