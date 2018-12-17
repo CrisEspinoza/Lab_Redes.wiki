@@ -12,7 +12,7 @@ Luego realizada la lectura, y de seleccionar la opción correspondiente a la de 
 
 * Gráficos Amplitud[dB] v/s Tiempo[s] 
 
-<p float="left">
+<p align="center">
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Tiempo_Moduladora.png" width="350" />
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Portadora_handel.png" width="350" /> 
 
@@ -25,7 +25,7 @@ Al realizar la modulación correspondiente con estas dos señales, el grafico de
 
 Como se puede observar a simple vista, pareciera que la señal modulada es exactamente igual, o al menos casi idéntica que la señal moduladora, sin embargo existe una variación, para verificar esto realizamos un zoom sobre las la señal moduladora y modulada, obteniendo solo un extracto de ellas entre los 0 y 0.05 segundos para analizarlas con mejor detalle, esto es lo que se obtiene:
 
-<p float="left">
+<p align="center">
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Moduladora_0.05.png" width="350" />
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Modulada_0.05.png" width="350" /> 
 
@@ -33,7 +33,7 @@ Donde es posible evidenciar con mejor detalle que existe una diferencia en la am
 
 * Gráficos Amplitud[dB] v/s Frecuencia[Hz]
 
-<p float="left">
+<p align="center">
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Frecuencia_Moduladora_4000.png" width="350" />
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Frecuencia_Portadora_4000.png" width="350" /> 
 
@@ -50,7 +50,7 @@ Recien realizada la modulación del audio, es posible proceder con su demodulaci
 
 * Gráficos Amplitud[dB] v/s Tiempo[s] 
 
-<p float="left">
+<p align="center">
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Modulada_0.05.png" width="350" />
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Portadora_0.010.png" width="316" /> 
 
