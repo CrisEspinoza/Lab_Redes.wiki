@@ -34,13 +34,13 @@ Donde es posible evidenciar con mejor detalle que existe una diferencia en la am
 * Gráficos Amplitud[dB] v/s Frecuencia[Hz]
 
 <p float="left">
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Frecuencia_Moduladora_50hz.png" width="350" />
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Frecuencia_Portadora_50hz.png" width="350" /> 
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Frecuencia_Moduladora_4000.png" width="350" />
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Frecuencia_Portadora_4000.png" width="350" /> 
 
 Los gráficos anteriores corresponden a los espectros de frecuencia para las señales moduladora y portadora, de las cuales es posible comparar el ancho de banda que utiliza, debido a que primera es la que lleva el mensaje su ancho de tiene un mayor rango que la de la señal portadora. Con respecto al espectro de la señal portadora, es posible apreciar que la transformada de la señal coseno corresponde a un impulso en el dominio de las frecuencias. Al realizar la modulación AM, gráficamente se esperaría un desplazamiento del espectro de la señal moduladora hacia la frecuencias de la señal portadora, pues así es como funciona este tipo de modulación, esto se verifica en el siguiente gráfico correspondiente al espectro de la señal modulada:
 
 <p align="center">
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Frecuencia_Modulada_50hz.png" width="350" />
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Frecuencia_Modulada_4000.png" width="350" />
 
 A simple vista es posible apreciar que pareciera como si el espectro de la señal moduladora se desplazara hacia las frecuencias de la señal portadora, efectivamente se produce una **convolución** entre ambas funciones.
 
@@ -57,3 +57,9 @@ Recien realizada la modulación del audio, es posible proceder con su demodulaci
 Donde el primer gráfico corresponde a la señal modulada anteriormente, y el segundo corresponde a la señal portadora en el tiempo anterior con un zoom aplicado, donde se verifica que corresponde a la señal coseno. Dadas estas dos señales, y de acuerdo a la formula de demodulación especificada en secciones anteriores, corresponde a la multiplicación de la señal ya modulada con misma señal portadora utilizada en la modulación, todo esto en el dominio del tiempo, resultando algo similar a la señal de audio original.
 
 * Gráficos Amplitud[dB] v/s Frecuencia[Hz]
+
+<p align="center">
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Gradico_Frecuencia_Demodulada_4000.png" width="350" />
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Frecuencia_Moduladora_4000.png" width="350" />
+
+EL gráfico de la izquierda corresponde a la señal demodulada, con la aplicación de la transformada de fourier, razón por la que esta en el dominio de las frecuencias, mientras que el gráfico de la derecha corresponde a la señal original que estamos tratando de rescatar, a simple vista si ignoramos los espectros de frecuencia cercanos
