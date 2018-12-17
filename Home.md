@@ -6,8 +6,7 @@ El presente trabajo se desarrolla en el marco del desarrollo del laboratorio exp
 
 ## Motivación
 
-La motivación principal del proyecto es cumplir el objetivo de implementar un sistema de comunicación digital que logre transmitir un texto cualquiera a través de los walkie talkie, poniendo en practica los conocimientos teóricos aprendidos en el curso de redes de computadores y comparar lo obtenido con la teoría, y así entender de mejor manera los conceptos e investigar si es necesario.
-
+La motivación para la realización del proyecto de laboratorio es transmitir, de forma optima, datos digitales de un punto a otro en el mundo real, esto quiere decir transmitir datos digitales por un medio físico (aire) que es analógico. Y de esta forma lograr la transferencia de datos de un punto a otro, manteniendo la coherencia de la información, entre los dos puntos, a la mayor tasa de bits posible, utilizando para ello la modulación y parámetros mas adecuada.
 
 ## Introducción 
 
@@ -15,9 +14,11 @@ La comunicación digital es la transferencia física de los datos (un flujo de b
 
 Los datos transmitidos pueden ser mensajes digitales procedentes de una fuente de datos, por ejemplo un ordenador o un teclado. También puede ser una señal análoga como una llamada telefónica o una señal de vídeo, digitalizado en un flujo de bits.
 
-La comunicación digital permite que los datos a transmitir sean de una manera eficiente a través de la utilización de la información codificada digital-mente enviado a través de señales de datos. Estas señales de datos son fácilmente comprimidos y, como tal, puede ser transmitido con precisión y velocidad.
+La comunicación digital permite que los datos a transmitir sean de una manera eficiente a través de la utilización de la información codificada digitalmente enviado a través de señales de datos. Estas señales de datos son fácilmente comprimidos y, como tal, puede ser transmitido con precisión y velocidad.
 
-Considerando lo anterior mencionado, se da paso al desarrollo del proyecto el cual consiste en implementar un sistema digital de comunicaciones, que permita transmitir texto utilizando un par de walkie talkies como canal o medio. Para esto se deben seguir todos los bloques que implique el sistema de comunicación digital para lograr el envío y recepción de los datos del texto, utilizando modulaciones digitales a través de los walkie talkie, considerando además las dificultades que tiene el medio.
+Pero antes que todo es necesario saber que es una señal, entender e interpretar que es lo que se muestra en los gráficos y como transmitir las señales utilizando las modulaciones, para ello en primera instancia se analizan las señales analógicas, para luego pasar a las señales digitales. Por lo cual el proyecto de la laboratorio parte con el análisis de las señales.
+
+Considerando lo anterior dicho, se da paso al desarrollo del proyecto el cual consiste en implementar un sistema digital de comunicaciones, que permita transmitir texto utilizando un par de walkie talkies como canal o medio. Para esto se deben seguir todos los bloques que implique el sistema de comunicación digital para lograr el envío y recepción de los datos del texto, utilizando modulaciones digitales a través de los walkie talkie, considerando además las dificultades que tiene el medio.
 
 
 ## Objetivos
@@ -27,12 +28,13 @@ Considerando lo anterior mencionado, se da paso al desarrollo del proyecto el cu
       * Transmitir texto a través de un par walkie talkie.
 
    * Objetivos Específicos
-      * Transformar texto en audio.
+      * Transformar texto en datos binarios(bits).
+      * Transformar bits del texto en audio.
       * Analizar audio a través de gráficos del dominio del tiempo, del dominio de la frecuencia y para este utilizando la 
         transformada de Fourier y la anti transformada, y además obtener un espectrograma.
-      * Aplicar filtros al audio, como pasa bajo, pasa alto y pasa banda, graficar y analizar los datos obtenidos.
-      * Aplicar modulación al audio graficar y analizar los datos obtenidos.
-      * Realizar proceso inverso para obtener el texto original.
+      * Aplicar filtros al audio, como pasa bajo, pasa alto y pasa banda, gráficar y analizar los datos obtenidos.
+      * Aplicar modulación al audio, gráficar y analizar los datos obtenidos.
+      * Realizar demodulación para obtener el texto original.
 
 
 ## Problema
