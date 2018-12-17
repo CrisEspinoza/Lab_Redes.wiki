@@ -29,11 +29,7 @@
 
  * A continuación procedemos a escoger la instruccion numero 2 donde nos surgirá la siguiente ventana: 
 
-    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/InstruccionesDeUso/imagen3.png]]
-
- * Donde tenemos que colocar los parámetros con los cuales vamos a utilizar para realizar el análisis al audio ingresado, los datos que solicita son los siguientes y se ven solicitados como muestra la siguiente imagen
-
-    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/InstruccionesDeUso/imagen4.png]]
+    [[https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_1/InstruccionesDeUso/imagen7.png]]
 
  * Al terminar de mostrar y generar cada uno de los gráficos tenemos que nos muestra la siguiente ventana el programa, la cual la apreciamos en la imagen que se ve a continuación 
 
