@@ -76,7 +76,7 @@ Finalmente aplicando la transformada de fourier inversa, para verificar las señ
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Tiempo_Demodulada_ook.png" width="350" />
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_TIempo_Moduladora_ook.png" width="350" />
 
-Donde a simple vista pareciese al igual que en el caso de las frecuencias, ambas señales son idénticas, sin embargo para asegurarnos de aquello realizaremos un zoom para el segmento de tiempo comprendido entre los 0 y 0.05 segundos y verificaremos que ambas señales son iguales:
+Donde a simple vista pareciese al igual que en el caso de las frecuencias, ambas señales son idénticas, sin embargo para asegurarnos de aquello realizaremos un zoom para el segmento de tiempo comprendido entre los 0.1 y 0.16 segundos y verificaremos que ambas señales son iguales:
 
 <p align="center">
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Tiempo_Demodulada_0.16_ook.png" width="350" />
