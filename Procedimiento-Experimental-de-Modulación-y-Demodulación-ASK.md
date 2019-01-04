@@ -4,7 +4,7 @@ A continuación se detallan los procedimientos respectivos de la modulación y d
 
 * Señales Portadoras: Coseno | Frecuencia: 1000 Hz
 
-* Tasa de Bits: 10 bits/segundo
+* Tasa de Bits: 10 bits / segundo
 
 ### Modulación
 
