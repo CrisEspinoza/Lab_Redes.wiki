@@ -12,7 +12,7 @@
     * Analogico
       * **[Modulacion y Demodulación AM](https://github.com/CrisEspinoza/Lab_Redes/wiki/Procedimiento-Experimental-de-Modulaci%C3%B3n-y-Demodulaci%C3%B3n-AM)**
       * **[Modulación FM](https://github.com/CrisEspinoza/Lab_Redes/wiki/Procedimiento-Experimental-de-Modulaci%C3%B3n-FM)** 
-    * Análisis
+    * Análisis Analogico
       * **[Análisis 1_AM](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-1-de-modulaci%C3%B3n-y-demodulaci%C3%B3n-AM)**
       * **[Análisis 2_AM](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-2-de-modulaci%C3%B3n-y-demodulaci%C3%B3n-AM)**
       * **[Análisis 3_FM](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-3-de-modulaci%C3%B3n-FM)**
@@ -21,6 +21,13 @@
       * **[Modulacion y Demodulación ASK](https://github.com/CrisEspinoza/Lab_Redes/wiki/Procedimiento-Experimental-de-Modulaci%C3%B3n-y-Demodulaci%C3%B3n-AM)**
       * **[Modulacion y Demodulación FSK](https://github.com/CrisEspinoza/Lab_Redes/wiki/Procedimiento-Experimental-de-Modulaci%C3%B3n-y-Demodulaci%C3%B3n-AM)**
       * **[Modulacion y Demodulación PSK](https://github.com/CrisEspinoza/Lab_Redes/wiki/Procedimiento-Experimental-de-Modulaci%C3%B3n-y-Demodulaci%C3%B3n-AM)**
+    * Análisis Digital
+      * **[Análisis 1_ASK](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-1-de-modulaci%C3%B3n-y-demodulaci%C3%B3n-AM)**
+      * **[Análisis 2_ASK](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-2-de-modulaci%C3%B3n-y-demodulaci%C3%B3n-AM)**
+      * **[Análisis 1_FSK](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-3-de-modulaci%C3%B3n-FM)**
+      * **[Análisis 2_FSK](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-4-de-modulaci%C3%B3n-FM)**
+      * **[Análisis 1_PSK](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-3-de-modulaci%C3%B3n-FM)**
+      * **[Análisis 2_PSK](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-4-de-modulaci%C3%B3n-FM)**
   * **[ Recepción y demodulación ](https://github.com/CrisEspinoza/Lab_Redes/wiki/Protocolos-de-enlace-y-acceso-al-medio)**
   * **[ Protocolos de enlace y acceso al medio](https://github.com/CrisEspinoza/Lab_Redes/wiki/Protocolos-de-red-y-prototipado-final)**
   * **[Protocolos de red y prototipado final](https://github.com/CrisEspinoza/Lab_Redes/wiki/Recepci%C3%B3n-y-demodulaci%C3%B3n)**
