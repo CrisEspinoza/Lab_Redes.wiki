@@ -13,14 +13,16 @@ Luego de haber seleccionado la opción de modulación del menú del programa, y 
 * Gráficos Amplitud[dB] v/s Tiempo[s] 
 
 <p align="center">
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Tiempo_Moduladora.png" width="350" />
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Portadora_handel.png" width="350" /> 
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_5_ASK.png" width="350" />
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_10_ASK.png" width="365" /> 
 
 Donde la imagen de la izquierda y derecha corresponden a la primera y segunda señal portadora, y como es posible apreciar en el eje y, con sus respectivas amplitudes. Ahora a través de la modulación, cada valor binario de la señal moduladora es asignado a una de estas dos señales portadoras, donde a la primera se asignan los 0 y a la segunda los 1. La señal modulada se muestra a continuación:
 
 <p align="center">
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Modulada_ASK.png" width="350" />
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Modulada_Zoom_ASK.png" width="350" /> 
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Modulada_Zoom_ASK.png" width="365" /> 
+
+En la primera imagen es posible apreciar como existe una modulación en amplitud, donde los 1 y 0 están asignados a una portadora distinta, razón por la cual en para ciertos intervalos de tiempo la señal modulada oscila en amplitud 10 y otras en 5, dependiendo del valor binario de la señal moduladora. La segunda imagen corresponde a una ampliación de la primera entre los segundos 0.0020 y 0.0045 , para visualizar con mejor detalle la variacion de amplitud a lo largo de la señal.
 
 
 
