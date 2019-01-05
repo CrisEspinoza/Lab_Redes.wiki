@@ -8,4 +8,6 @@ A continuación se detallan los procedimientos respectivos de la modulación y d
 
 ### Modulación
 
+Luego de haber seleccionado la opción de modulación del menú del programa, y luego la opción de modulación ASK, es necesario introducir las amplitudes deseadas para ambas señales portadoras, las cuales se sugiere que sean distintas con el fin de poder apreciar con mayor detalle el funcionamiento de esta modulación
+
 ### Demodulación
