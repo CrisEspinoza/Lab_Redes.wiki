@@ -16,4 +16,5 @@ Luego de haber seleccionado la opción de modulación del menú del programa, y 
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/Grafico_Tiempo_Moduladora.png" width="350" />
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_2/Salida/_Grafico_Tiempo_Portadora_handel.png" width="350" /> 
 
+Donde la imagen de la izquierda y derecha corresponden a la primera y segunda señal portadora, y como es posible apreciar en el eje y, con sus respectivas amplitudes.
 ### Demodulación
