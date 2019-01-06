@@ -22,7 +22,7 @@ Donde la imagen de la izquierda y derecha corresponden a la primera y segunda se
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Modulada_PSK.png" width="340" />
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Modulada_Zoom_PSK.png" width="345" /> 
 
-En la primera imagen es posible apreciar como existe una modulación en frecuencia, donde los 1 y 0 están asignados a una portadora distinta, razón por la cual en para ciertos intervalos de tiempo la señal modulada oscila en frecuencia 1000 [Hz] y otras en 500 [Hz], dependiendo del valor binario de la señal moduladora. La segunda imagen corresponde a una ampliación de la primera entre los segundos 0.0020 y 0.0045 , para visualizar con mejor detalle la variación de frecuencias a lo largo de la señal.
+Las imágenes anteriores corresponden a la modulación de las señales, para la primera imagen es imposible visualizar con claridad que exista un cambio de fase para instantes determinados, razón por la cual se realiza un zoom, correspondiente a la segunda imagen, esto entre los tiempos 0.00315 y 0.00350 segundos. Aquí se aprecia mas claramente que para el tiempo correspondiente a la mitad del intervalo anterior, aproximadamente a los 0.003325 segundos, existe un cambio de fase en la señal, razón por la cual se ve ese segmento en forma de "M", esto marca un cambio entre un bit y otro para la señal binaria.
 
 
 
