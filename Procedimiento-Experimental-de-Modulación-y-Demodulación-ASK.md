@@ -24,9 +24,5 @@ Donde la imagen de la izquierda y derecha corresponden a la primera y segunda se
 
 En la primera imagen es posible apreciar como existe una modulación en amplitud, donde los 1 y 0 están asignados a una portadora distinta, razón por la cual en para ciertos intervalos de tiempo la señal modulada oscila en amplitud 10 y otras en 5, dependiendo del valor binario de la señal moduladora. La segunda imagen corresponde a una ampliación de la primera entre los segundos 0.0020 y 0.0045 , para visualizar con mejor detalle la variacion de amplitud a lo largo de la señal.
 
-
-
-
-
-
 ### Demodulación
+
