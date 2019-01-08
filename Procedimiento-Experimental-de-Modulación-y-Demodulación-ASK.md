@@ -4,11 +4,11 @@ A continuación se detallan los procedimientos respectivos de la modulación y d
 
 * Señales Portadoras: Coseno | Frecuencia: 7000 Hz
 
-* Tasa de Bits: 10 bits / segundo
+* Tasa de Bits: 0.5 bits / segundo
 
 ### Modulación
 
-Luego de haber seleccionado la opción de modulación del menú del programa, y luego la opción de modulación ASK, es necesario introducir las amplitudes deseadas para ambas señales portadoras, las cuales se sugiere que sean distintas con el fin de poder apreciar con mayor detalle el funcionamiento de esta modulación, para efectos de este procedimiento se escogen las amplitudes 5 y 10 [m] para las señales portadoras 1 y 2 respectivamente, de acuerdo a los parametros anteriores, los resultados obtenidos son los siguientes:
+Luego de haber seleccionado la opción de modulación del menú del programa, y luego la opción de modulación ASK, es necesario introducir las amplitudes deseadas para ambas señales portadoras, las cuales se sugiere que sean distintas con el fin de poder apreciar con mayor detalle el funcionamiento de esta modulación, para efectos de este procedimiento se escogen las amplitudes 5 y 10 [m] para las señales portadoras 1 y 2 respectivamente, de acuerdo a los parámetros anteriores, los resultados obtenidos son los siguientes:
 
 * Gráficos Amplitud[dB] v/s Tiempo[s] 
 
