@@ -48,5 +48,5 @@ Ahora para poder recuperar la señal original, es necesario utilizar correlacion
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Correlacionador_0_ASK.png" width="340" />
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Correlacionador_1_ASK.png" width="340" /> 
 
-
+Finalmente al aplicar los correlaciones anteriores a la señal modulada, se obtiene el arreglo de bits original.
 
