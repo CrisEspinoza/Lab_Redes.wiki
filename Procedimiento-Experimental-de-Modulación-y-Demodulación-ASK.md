@@ -26,7 +26,7 @@ En la primera imagen es posible apreciar como existe una modulación en amplitud
 
 ### Demodulación
 
-Solo posterior a realizar la modulación anterior, es posible realizar la demodulación de la misma, para acercar este procedimiento mucho mas a como se produce en la realidad, a la señal modulada se la aplica un "ruido", simulando a las distintas señales que se acoplan a la señal modulada que no son deseadas, tales como el ruido térmico, imperfecciones del canal de comunicaciones, etc. Esto se realiza simplemente utilizando la definición de **Ruido Blanco Gaussiano Aditivo", por lo que simplemente se genera una señal aleatoria de una determinada amplitud y frecuencia, y se le suma a la señal modulada, al ser una modulación en amplitud, este ruido distorsiona la amplitud de esta. A partir de esto se generan los siguientes graficos
+Solo posterior a realizar la modulación anterior, es posible realizar la demodulación de la misma, para acercar este procedimiento mucho mas a como se produce en la realidad, a la señal modulada se la aplica un "ruido", simulando a las distintas señales que se acoplan a la señal modulada que no son deseadas, tales como el ruido térmico, imperfecciones del canal de comunicaciones, etc. Esto se realiza simplemente utilizando la definición de **Ruido Blanco Gaussiano Aditivo**, por lo que simplemente se genera una señal aleatoria de una determinada amplitud y frecuencia, y se le suma a la señal modulada, al ser una modulación en amplitud, este ruido distorsiona la amplitud de esta. A partir de esto se generan los siguientes gráficos
 
 * Gráficos Amplitud[dB] v/s Tiempo[s] 
 
