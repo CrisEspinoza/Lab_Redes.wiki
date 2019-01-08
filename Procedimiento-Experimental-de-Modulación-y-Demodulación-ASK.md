@@ -22,9 +22,22 @@ Donde la imagen de la izquierda y derecha corresponden a la primera y segunda se
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Modulada_ASK.png" width="340" />
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Modulada_Zoom_ASK.png" width="355" /> 
 
-En la primera imagen es posible apreciar como existe una modulación en amplitud, donde los 1 y 0 están asignados a una portadora distinta, razón por la cual en para ciertos intervalos de tiempo la señal modulada oscila en amplitud 10 y otras en 5, dependiendo del valor binario de la señal moduladora. La segunda imagen corresponde a una ampliación de la primera entre los segundos 0.0020 y 0.0045 , para visualizar con mejor detalle la variacion de amplitud a lo largo de la señal.
+En la primera imagen es posible apreciar como existe una modulación en amplitud, donde los 1 y 0 están asignados a una portadora distinta, razón por la cual en para ciertos intervalos de tiempo la señal modulada oscila en amplitud 10 y otras en 5, dependiendo del valor binario de la señal moduladora. La segunda imagen corresponde a una ampliación de la primera entre los segundos 0.01650 y 0.01680 , para visualizar con mejor detalle la variación de amplitud a lo largo de la señal.
 
 ### Demodulación
 
-Solo posterior a realizar la modulación anterior, es posible realizar la demodulacion de la misma, para acercar este procedimiento mucho mas a como se produce en la realidad, a la señal modulada se la aplica un "ruido", simulando a las distintas señales que se acoplan a la señal modulada que no son deseadas, tales como el ruido térmico, imperfecciones del canal de comunicaciones, etc. Esto se realiza simplemente utilizando la definición de **Ruido Blanco Gaussiano Aditivo", por lo que simplemente se genera una señal aleatoria de una determinada amplitud y frecuencia, y se le suma a la señal modulada, al ser una modulación en amplitud, este ruido distorsiona la amplitud de esta.
+Solo posterior a realizar la modulación anterior, es posible realizar la demodulación de la misma, para acercar este procedimiento mucho mas a como se produce en la realidad, a la señal modulada se la aplica un "ruido", simulando a las distintas señales que se acoplan a la señal modulada que no son deseadas, tales como el ruido térmico, imperfecciones del canal de comunicaciones, etc. Esto se realiza simplemente utilizando la definición de **Ruido Blanco Gaussiano Aditivo", por lo que simplemente se genera una señal aleatoria de una determinada amplitud y frecuencia, y se le suma a la señal modulada, al ser una modulación en amplitud, este ruido distorsiona la amplitud de esta. A partir de esto se generan los siguientes graficos
 
+* Gráficos Amplitud[dB] v/s Tiempo[s] 
+
+<p align="center">
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Ruido_ASK.png" width="340" />
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Ruido_Zoom_ASK.png" width="350" /> 
+
+Los graficos anteriores corresponden a la señal correspondiente al ruido blanco gaussiano aditivo, el cual se genera de manera aleatoria, para una mejor visualizacion se aplica un zoom a este grafico, correspondiente a la imagen de la derecha. Luego, aplicando este ruido a la señal modulada en el punto anterior, se obtienen los siguientes gráficos
+
+<p align="center">
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Se%C3%B1al_Ruido_ASK.png" width="340" />
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Se%C3%B1al_Ruido_Zoom_ASK.png" width="350" /> 
+
+Lo anterior corresponde al resultado de la suma de la señal modulada con el ruido blanco gaussiano aditivo, donde es posible verificar que, por un lado el ruido afecta directamente a la amplitud de la señal modulada, la cual se verifica que se distorsiona, y segundo el carácter aditivo del ruido blanco, observándose que las nuevas amplitudes de la señal toman valores aproximadamente de 20 y 15 [m], que resulta de la suma de las amplitudes de las dos señales portadoras moduladas 5 y 10, respectivamente, con la amplitud de la señal de ruido, 10 en este caso.
