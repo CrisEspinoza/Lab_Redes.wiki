@@ -2,7 +2,7 @@ A continuación se detallan los procedimientos respectivos de la modulación y d
 
 * Señal Moduladora: [0, 1, 0, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 0, 1]
 
-* Señales Portadoras: Coseno | Frecuencia: 1000 Hz
+* Señales Portadoras: Coseno | Frecuencia: 7000 Hz
 
 * Tasa de Bits: 10 bits / segundo
 
