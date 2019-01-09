@@ -1,6 +1,6 @@
-Los parámetros del primer análisis FSK son los siguientes:
+Para este primer análisis FSK utilizaremos los siguientes parametros:
 
-* Señal Moduladora (Audio): handel
+* Señal Moduladora (Texto): "hola mundo"
 
 * Señales Portadoras: Coseno
 
@@ -10,22 +10,34 @@ Los parámetros del primer análisis FSK son los siguientes:
 
 * Tasa de Bits: 10000 bits / segundo
 
-### Modulacion
+### Modulación
 
-Al modular la señal anterior, es posible obtener un arreglo binario generado con las señal de entrada, similar al arreglo utilizado en el procedimiento experimental, el arreglo binario que se obtiene es el siguiente:
+Luego de introducir el texto por consola como se solicita, se genera un arreglo estático binario similar a los arreglos utilizados en el procedimiento experimental de la modulación correspondiente, el arreglo generado es el siguiente:
 
-> [0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 1, 1, 0, 0, 0, 0]
+> [0, 1, 1, 0, 1, 0, 0, 0, 0, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 0, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 1, 0, 1, 0, 1, 1, 1, 0, 1, 0, 1, 0, 1, 1, 0, 1, 1, 1, 0, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1, 1, 1, 1]
 
-En base a esto se obtienen los siguientes graficos:
-
-* Gráficos Amplitud[dB] v/s Tiempo[s] 
+A partir de este arreglo se generan los siguiente gráficos:
 
 <p align="center">
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_1_handel.png" width="900" title="Señal Portadora 1"/>
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_2_handel.png" width="900" title="Señal Portadora 2"/> 
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Modulada_handel.png" width="900" title="Señal Modulada"/> 
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_1_Analisis_1_FSK.png" width="800" title="Primera Señal Portadora"/>
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_2_Analisis_1_FSK.png" width="800" title="Segunda Señal Portadora"/> 
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Modulada_Analisis_1_FSK.png" width="820" title="Señal Modulada"/>
 
-Desde arriba hacia abajo se tiene la primera y segunda señal portadora con amplitudes de 10, y por ultimo la señal modulada, donde se puede apreciar que su frecuencia se ve modificada para ciertos valores del tiempo, y que concuerdan con el arreglo binario, esto si le asigamos a la señal portadora de mas alta frecuencia el valor 0, y a la de mas baja frecuencia el valor 1.
+Desde arriba hacia abajo tenemos la primera y segunda señal portadora, y que para efecto de esta prueba se utiliza una amplitud de 10, y por ultimo se tiene la señal modulada, la cual solo se muestra en un intervalo de tiempo mas acotado para poder visualizar mejor el cambio de frecuencias, esto dado que el arreglo binario es demasiado grande para poder mostrarlo todo, aquí se evidencia que a la portadora con frecuencia mas alta se le asigna el valor 0, y los 1 a la de menor frecuencias.
 
-### Demodulacion
+### Demodulación
+
+Los graficos obtenidos de la demodulacion son los siguientes:
+
+<p align="center">
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Ruido_Analisis_1_FSK.png" width="800" title="Ruido"/>
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Señal_Ruido_Analisis_1_FSK.png" width="820" title="Señal con ruido"/> 
+
+La primera imagen corresponde a la señal de ruido generada, y la segunda a la sumatoria de la señal modulada con el ruido mismo, esto para el mismo intervalo de tiempo anterior, en este caso a diferencia de la modulación por amplitud, no influye en gran medida el ruido filtrado que afecta la amplitud de la señal al realizar su modulación respectiva, esto ya que el mensaje no se almacena en la amplitud sino que en las frecuencias, las cuales se mantienen inmunes ante el efecto del ruido.
+
+A continuacion se muestran los correlacionadores utilizados en el proceso de la recuperacion de los bits desde las eñal con el efecto del ruido: 
+
+<p align="center">
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Correlacionador_0_Analisis_1_FSK.png" width="350" title="Correlacionador 0"/>
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Correlacionador_1_Analisis_1_FSK.png" width="350" title="Correlacionador 1"/> 
 
