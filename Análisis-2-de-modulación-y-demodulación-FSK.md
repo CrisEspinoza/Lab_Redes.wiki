@@ -22,3 +22,5 @@ A partir de este arreglo se generan los siguiente gráficos:
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_1_Analisis_1_FSK.png" width="800" title="Primera Señal Portadora"/>
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_2_Analisis_1_FSK.png" width="800" title="Segunda Señal Portadora"/> 
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Modulada_Analisis_1_FSK.png" width="800" title="Señal Modulada"/>
+
+Desde arriba hacia abajo tenemos la primera y segunda señal portadora, y que para efecto de esta prueba se utiliza una amplitud de 10, y por ultimo se tiene la señal modulada, la cual solo se muestra en un intervalo de tiempo mas acotado para poder visualizar mejor el cambio de frecuencias, esto dado que el arreglo binario es demasiado grande para poder mostrarlo todo, aqui se evidencia que a la portadora con frecuencia mas alta se le asigna el valor 0, y los 1 a la de menor frecuencias
