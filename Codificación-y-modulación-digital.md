@@ -23,6 +23,10 @@
     * [Análisis 2 - AM](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-2-de-modulaci%C3%B3n-y-demodulaci%C3%B3n-AM)
     * [Análisis 1 - FM](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-3-de-modulaci%C3%B3n-FM)
     * [Análisis 2 - FM](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-4-de-modulaci%C3%B3n-FM)
+    * [Análisis 1 - FSK]()
+    * [Análisis 2 - FSK]()
+    * [Análisis 1 - PSK]()
+    * [Análisis 2 - PSK]()
  
 ## Conclusiones
 
