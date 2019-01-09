@@ -17,5 +17,6 @@ Al modular la señal anterior se obtienen los siguientes gráficos:
 * Gráficos Amplitud[dB] v/s Tiempo[s] 
 
 <p align="center">
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_1_FSK.png" width="340" />
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_2_FSK.png" width="345" /> 
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_1_handel.png" width="340" />
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_2_handel.png" width="345" /> 
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Modulada_handel.png" width="345" /> 
