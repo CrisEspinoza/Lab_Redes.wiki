@@ -1,4 +1,4 @@
-Para este primer análisis FSK utilizaremos los siguientes parametros:
+Para este primer análisis PSK utilizaremos los siguientes parámetros:
 
 * Señal Moduladora (Texto): "hola mundo"
 
