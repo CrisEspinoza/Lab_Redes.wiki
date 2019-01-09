@@ -17,6 +17,8 @@ Al modular la señal anterior se obtienen los siguientes gráficos:
 * Gráficos Amplitud[dB] v/s Tiempo[s] 
 
 <p align="center">
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_1_handel.png" width="900" />
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_2_handel.png" width="900" /> 
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Modulada_handel.png" width="900" /> 
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_1_handel.png" width="900" title="Señal Portadora 1"/>
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_2_handel.png" width="900" title="Señal Portadora 2"/> 
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Modulada_handel.png" width="900" title="Señal Modulada"/> 
+
+Desde arriba hacia abajo se tiene la primera y segunda señal portadora con amplitudes de 10, y por ultimo la señal modulada, donde se puede apreciar que su frecuencia se ve modificada para ciertos valores del tiempo
