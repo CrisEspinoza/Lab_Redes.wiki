@@ -19,6 +19,6 @@ Luego de introducir el texto por consola como se solicita, se genera un arreglo 
 A partir de este arreglo se generan los siguiente gráficos:
 
 <p align="center">
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_1_Analisis_1_FSK.png" width="800" title="Primera Señal Portadora/>
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_2_Analisis_1_FSK.png" width="800" title="Segunda Señal Portadora/> 
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Modulada_Analisis_1_FSK.png" width="800" title="Señal Modulada/>
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_1_Analisis_1_FSK.png" width="800" title="Primera Señal Portadora"/>
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_2_Analisis_1_FSK.png" width="800" title="Segunda Señal Portadora"/> 
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Modulada_Analisis_1_FSK.png" width="800" title="Señal Modulada"/>
