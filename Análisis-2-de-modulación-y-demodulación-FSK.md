@@ -33,5 +33,11 @@ Los graficos obtenidos de la demodulacion son los siguientes:
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Ruido_Analisis_1_FSK.png" width="800" title="Ruido"/>
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Señal_Ruido_Analisis_1_FSK.png" width="820" title="Señal con ruido"/> 
 
-La primera imagen corresponde a la señal de ruido generada, y la segunda a la sumatoria de la señal modulada con el ruido mismo, esto para el mismo intervalo de tiempo anterior, en este caso a diferencia de la modulación por amplitud, no influye en gran medida el ruido filtrado que afecta la amplitud de la señal al realizar su modulación respectiva, esto ya que el mensaje no se almacena en la amplitud sino que en las frecuencias, las cuales se mantienen intactas ante el efecto del ruido.
+La primera imagen corresponde a la señal de ruido generada, y la segunda a la sumatoria de la señal modulada con el ruido mismo, esto para el mismo intervalo de tiempo anterior, en este caso a diferencia de la modulación por amplitud, no influye en gran medida el ruido filtrado que afecta la amplitud de la señal al realizar su modulación respectiva, esto ya que el mensaje no se almacena en la amplitud sino que en las frecuencias, las cuales se mantienen inmunes ante el efecto del ruido.
+
+A continuacion se muestran los correlacionadores utilizados en el proceso de la recuperacion de los bits desde las eñal con el efecto del ruido: 
+
+<p align="center">
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Correlacionador_0_Analisis_1_FSK.png" width="800" title="Correlacionador 0"/>
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Correlacionador_1_Analisis_1_FSK.png" width="800" title="Correlacionador 1"/> 
 
