@@ -12,7 +12,9 @@ Los parámetros del primer análisis FSK son los siguientes:
 
 ### Modulacion
 
-Al modular la señal anterior se obtienen los siguientes gráficos:
+Al modular la señal anterior, es posible obtener un arreglo binario generado con las señal de entrada, similar al arreglo utilizado en el procedimiento experimental, el arreglo binario que se obtiene es el siguiente:
+
+> [0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 1, 1, 0, 0, 0, 0]
 
 * Gráficos Amplitud[dB] v/s Tiempo[s] 
 
