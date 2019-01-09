@@ -23,10 +23,6 @@
       * **[Modulacion y Demodulación FSK](https://github.com/CrisEspinoza/Lab_Redes/wiki/Procedimiento-Experimental-de-Modulaci%C3%B3n-y-Demodulaci%C3%B3n-FSK)**
       * **[Modulacion y Demodulación PSK](https://github.com/CrisEspinoza/Lab_Redes/wiki/Procedimiento-Experimental-de-Modulaci%C3%B3n-y-Demodulaci%C3%B3n-PSK)**
     * Análisis Digital
-      * **[Análisis 1_OOK](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-1-de-modulaci%C3%B3n-y-demodulaci%C3%B3n-OOK)**
-      * **[Análisis 2_OOK](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-2-de-modulaci%C3%B3n-y-demodulaci%C3%B3n-OOK)**
-      * **[Análisis 1_ASK](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-1-de-modulaci%C3%B3n-y-demodulaci%C3%B3n-ASK)**
-      * **[Análisis 2_ASK](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-2-de-modulaci%C3%B3n-y-demodulaci%C3%B3n-ASK)**
       * **[Análisis 1_FSK](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-2-de-modulaci%C3%B3n-y-demodulaci%C3%B3n-FSK)**
       * **[Análisis 2_FSK](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-2-de-modulaci%C3%B3n-y-demodulaci%C3%B3n-FSK)**
       * **[Análisis 1_PSK](https://github.com/CrisEspinoza/Lab_Redes/wiki/An%C3%A1lisis-2-de-modulaci%C3%B3n-y-demodulaci%C3%B3n-PSK)**
