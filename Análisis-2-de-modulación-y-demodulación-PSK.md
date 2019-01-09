@@ -1,6 +1,6 @@
 Para este primer análisis PSK utilizaremos los siguientes parámetros:
 
-* Señal Moduladora (Texto): "hola mundo"
+* Señal Moduladora (Texto): "Sometimes it is the people no one can imagine anything of who do the things no one can imagine ~ Alan Turing"
 
 * Señales Portadoras: Coseno
 
@@ -21,11 +21,11 @@ A partir de este arreglo se generan los siguiente gráficos:
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Portadora_2_Analisis_1_PSK.png" width="800" title="Segunda Señal Portadora"/> 
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Modulada_Analisis_1_PSK.png" width="820" title="Señal Modulada"/>
 
-Desde arriba hacia abajo tenemos la primera y segunda señal portadora, y que para efecto de esta prueba se utiliza una amplitud de 10 y un desfase de 90º para las segunda portadora con respecto a la primera, lo que se visualiza en el isntante en que t = 0, tienen distinta fase, y por ultimo se tiene la señal modulada, la cual solo se muestra en un intervalo de tiempo mas acotado para poder visualizar mejor el cambio de fases, las cuales se pueden visualizar en los extremos de la gráfica, esto dado que el arreglo binario es demasiado grande para poder mostrarlo todo.
+Desde arriba hacia abajo tenemos la primera y segunda señal portadora, y que para efecto de esta prueba se utiliza una amplitud de 8 y un desfase de 60º para las segunda portadora con respecto a la primera, lo que se visualiza en el instante en que t = 0, tienen distinta fase, y por ultimo se tiene la señal modulada, la cual solo se muestra en un intervalo de tiempo mas acotado para poder visualizar mejor el cambio de fases, las cuales se pueden visualizar en los extremos de la gráfica, esto dado que el arreglo binario es demasiado grande para poder mostrarlo todo.
 
 ### Demodulación
 
-Los gráficos obtenidos de la demodulacion son los siguientes:
+Los gráficos obtenidos de la demodulación son los siguientes:
 
 <p align="center">
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Ruido_Analisis_1_PSK.png" width="800" title="Ruido"/>
