@@ -24,9 +24,6 @@ Donde la imagen de la izquierda y derecha corresponden a la primera y segunda se
 
 Las imágenes anteriores corresponden a la modulación de las señales, para la primera imagen es imposible visualizar con claridad que exista un cambio de fase para instantes determinados, razón por la cual se realiza un zoom, correspondiente a la segunda imagen, esto entre los tiempos 0.00315 y 0.00350 segundos. Aquí se aprecia mas claramente que para el tiempo correspondiente a la mitad del intervalo anterior, aproximadamente a los 0.003325 segundos, existe un cambio de fase en la señal, razón por la cual se ve ese segmento en forma de "M", esto marca un cambio entre un bit y otro para la señal binaria.
 
-
-
-
-
-
 ### Demodulación
+
+Proximamente...:D
