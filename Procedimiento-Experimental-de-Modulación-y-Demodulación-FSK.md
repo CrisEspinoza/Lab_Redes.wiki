@@ -6,7 +6,7 @@ A continuación se detallan los procedimientos respectivos de la modulación y d
 
 * Frecuencia Portadora 2: 1000 [Hz]
 
-* Frecuencia Portadora 1: (Frecuencia Portadora 2 / 2) [Hz]
+* Frecuencia Portadora 1: (Frecuencia Portadora 2 / 4) [Hz]
 
 * Tasa de Bits: 10 bits / segundo
 
