@@ -40,7 +40,7 @@ Los graficos anteriores corresponden a la señal correspondiente al ruido blanco
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Se%C3%B1al_Ruido_OOK.png" width="340" />
   <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Se%C3%B1al_Ruido_Zoom_OOK.png" width="350" /> 
 
-Lo anterior corresponde al resultado de la suma de la señal modulada con el ruido blanco gaussiano aditivo, donde es posible verificar que, por un lado el ruido afecta directamente a la amplitud de la señal modulada, la cual se verifica que se distorsiona, y segundo el carácter aditivo del ruido blanco, observándose que las nuevas amplitudes de la señal toman valores aproximadamente de 20 y 15 [m], que resulta de la suma de las amplitudes de las dos señales portadoras moduladas 5 y 10, respectivamente, con la amplitud de la señal de ruido, 10 en este caso.
+Lo anterior corresponde al resultado de la suma de la señal modulada con el ruido blanco gaussiano aditivo, donde es posible verificar que, por un lado el ruido afecta directamente a la amplitud de la señal modulada, la cual se verifica que se distorsiona, y segundo el carácter aditivo del ruido blanco, observándose que las nuevas amplitudes de la señal toman valores aproximadamente de 18 y 10 [m], que resulta de la suma de las amplitudes de las dos señales portadoras moduladas 8 y 0, respectivamente, con la amplitud de la señal de ruido, 10 en este caso.
 
 Ahora para poder recuperar la señal original, es necesario utilizar correlacionadores para discernir a que segmento de la señal con ruido le corresponde cada valor binario 1 y 0, esto para que coincida con la señal digital de entrada. Estos correlacionadores se muestran a continuación:
 
