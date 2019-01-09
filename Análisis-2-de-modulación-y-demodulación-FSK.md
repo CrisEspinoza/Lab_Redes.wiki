@@ -38,6 +38,6 @@ La primera imagen corresponde a la señal de ruido generada, y la segunda a la s
 A continuacion se muestran los correlacionadores utilizados en el proceso de la recuperacion de los bits desde las eñal con el efecto del ruido: 
 
 <p align="center">
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Correlacionador_0_Analisis_1_FSK.png" width="800" title="Correlacionador 0"/>
-  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Correlacionador_1_Analisis_1_FSK.png" width="800" title="Correlacionador 1"/> 
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Correlacionador_0_Analisis_1_FSK.png" width="350" title="Correlacionador 0"/>
+  <img src="https://github.com/CrisEspinoza/Lab_Redes/blob/feature/Advance_3/Salida/Correlacionador_1_Analisis_1_FSK.png" width="350" title="Correlacionador 1"/> 
 
